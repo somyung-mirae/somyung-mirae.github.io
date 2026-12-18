@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>남양주 소명교회 미래세대 기도노트</title>
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="남양주 소명교회 미래세대 기도노트">
+<meta property="og:description" content="한 사람, 한 이름을 위한 중보기도">
+<meta property="og:image" content="thumb.png">
+<meta name="claude:search" content="교회 미래세대를 위한 온라인 중보기도노트입니다. 미래세대 5대 중보기도 제목과 요일별 자녀축복기도문, 유치부·유초등부·중고등부·청년부 아이들과 청년들의 사진과 기도제목, 실업인회 사업장 기도제목을 담았습니다. 부서를 고르고 이름을 누르면 개인 기도카드가 열리고, 아래로 스크롤하면 전체 기도제목을 한 번에 볼 수 있습니다. 중보기도 책자, 기도수첩을 웹으로 옮긴 형태입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Gowun+Batang:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#111816);--soft:light-dark(#F1F6F4,#1A2421);--line:light-dark(#D7E3DF,#2C3A36);--ink:light-dark(#14211E,#E9F0EE);--mute:light-dark(#4B5D58,#A6B7B2);--main:light-dark(#0E5E56,#0E5E56);--hot:light-dark(#D9502F,#FF8A68);--k:light-dark(#178A7E,#55CDBE);--e:light-dark(#8A4FB0,#C79BE6);--y:light-dark(#2368B0,#82B6EE);--a:light-dark(#9A5328,#E7A374);--b:light-dark(#3D4F63,#A8BACD)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Noto Sans KR',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-0.02em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+button,input{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+.verse{font-family:'Gowun Batang',serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--main);color:#fff;padding:34px 0 34px;overflow:hidden}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:end}
+.hero small{font-weight:700;color:#BFE6DF;font-size:15px}
+.hero h1{font-size:clamp(32px,5.2vw,52px);font-weight:900;color:#fff;margin:6px 0 12px;line-height:1.08}
+.hero p{margin:0;color:#DDF1ED;max-width:560px}
+.hero .verse{margin-top:16px;font-size:16px;color:#fff;border-left:3px solid #FFB199;padding-left:12px}
+.hero .verse b{display:block;font-family:'Noto Sans KR',sans-serif;font-size:13px;color:#BFE6DF;font-weight:500;margin-top:4px}
+.mosaic{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;align-self:stretch;align-content:end}
+.mosaic button{all:unset;cursor:pointer;aspect-ratio:3/4;border-radius:10px;overflow:hidden;background:#0B4A44}
+.mosaic button:focus-visible{outline:3px solid #FFB199}
+.mosaic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s}
+.mosaic button:hover img{transform:scale(1.07)}
+.stats{display:flex;flex-wrap:wrap;gap:8px 22px;margin:24px 0 0;padding:14px 0 18px;border-top:1px solid rgba(255,255,255,.18)}
+.stats div{font-size:14px;color:#BFE6DF}.stats b{font-size:26px;color:#fff;font-weight:900;margin-right:4px}
+@media(max-width:820px){.hero .top{grid-template-columns:minmax(0,1fr)}.mosaic{grid-template-columns:repeat(8,minmax(0,1fr))}}
+@media(max-width:480px){.mosaic{grid-template-columns:repeat(6,minmax(0,1fr))}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <small>꿈을 이루는 행복한 남양주 소명교회</small>
+        <h1>미래세대 기도노트</h1>
+        <p>한 사람, 한 이름을 위한 중보기도. 부서를 고르고 이름을 누르면 기도카드가 열리고, 아래로 내리면 모든 기도제목을 차례로 볼 수 있어요.</p>
+        <p class="verse">“모든 기도와 간구를 하되 항상 성령 안에서 기도하고 이를 위하여 깨어 구하기를 항상 힘쓰며 여러 성도를 위하여 구하라”<b>에베소서 6장 18절</b></p>
+      </div>
+      <div class="mosaic" id="mosaic" aria-label="기도 대상 사진"></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.nav a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;font-weight:700;font-size:15px;color:var(--ink);text-decoration:none;background:var(--soft)}
+.nav a.on{background:var(--c,var(--main));color:#fff}
+.nav a[data-c=k]{--c:var(--k)}.nav a[data-c=e]{--c:var(--e)}.nav a[data-c=y]{--c:var(--y)}.nav a[data-c=a]{--c:var(--a)}.nav a[data-c=b]{--c:var(--b)}
+.search{flex:none;margin-left:auto;display:flex;align-items:center}
+.search input{width:150px;height:44px;border:1.5px solid var(--line);border-radius:999px;padding:0 16px;background:var(--bg);color:var(--ink)}
+</style>
+<nav class="nav" aria-label="부서 바로가기">
+  <div class="wrap" id="navw">
+    <a href="#pray5">5대 중보기도</a>
+    <a href="#bless">자녀축복기도문</a>
+    <a href="#kinder" data-c="k">유치부</a>
+    <a href="#elem" data-c="e">유초등부</a>
+    <a href="#youth" data-c="y">중고등부</a>
+    <a href="#young" data-c="a">청년부</a>
+    <a href="#biz" data-c="b">실업인회</a>
+    <label class="search"><span class="sr" style="position:absolute;left:-9999px">이름 찾기</span><input id="q" type="search" placeholder="이름 찾기" autocomplete="off"></label>
+  </div>
+</nav>
+
+<style>
+.sec{padding:46px 0}
+.sec.alt{background:var(--soft)}
+.sec h2{font-size:clamp(28px,4vw,40px);font-weight:900}
+.lead{color:var(--mute);margin:6px 0 22px;max-width:720px}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.pc{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.pc .n{width:40px;height:40px;border-radius:50%;background:var(--main);color:#fff;display:grid;place-items:center;font-weight:900;font-size:19px}
+.pc h3{font-size:18px;font-weight:900;line-height:1.35}
+.pc .verse{font-size:15px;color:var(--main);line-height:1.6}
+:root[data-theme=dark] .pc .verse{color:#7FD6C8}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pc .verse{color:#7FD6C8}}
+.pc .verse i{font-style:normal;display:block;font-family:'Noto Sans KR';font-size:13px;color:var(--mute)}
+.pc ul{margin:0;padding-left:18px;font-size:14.5px}
+.pc li{margin:4px 0}
+@media(max-width:1100px){.five{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.five{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec alt" id="pray5">
+  <div class="wrap">
+    <h2>미래세대 5대 중보기도</h2>
+    <p class="lead">다음 세대가 진리 위에 서고, 거룩하게 자라며, 복음으로 열방을 섬기도록 온 성도가 함께 드리는 다섯 가지 기도입니다.</p>
+    <div class="five" id="five"></div>
+  </div>
+</section>
+
+<style>
+.days{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.days button{min-width:64px;min-height:56px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2;padding:4px 10px}
+.days button b{font-size:18px;font-weight:900}.days button span{font-size:12.5px;color:var(--mute)}
+.days button[aria-pressed=true]{background:var(--main);border-color:var(--main);color:#fff}.days button[aria-pressed=true] span{color:#CDEDE7}
+.namebox{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+.namebox label{font-weight:700;font-size:15px}
+.namebox input{height:46px;width:220px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;background:var(--bg);color:var(--ink)}
+.namebox small{color:var(--mute);font-size:13.5px}
+.bl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:0;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--bg)}
+.bl .side{background:var(--main);color:#fff;padding:26px}
+.bl .side .tag{display:inline-block;background:#fff;color:var(--main);font-weight:900;border-radius:999px;padding:2px 14px;font-size:15px}
+.bl .side h3{font-size:clamp(24px,3vw,32px);font-weight:900;margin:12px 0 18px;color:#fff;line-height:1.3}
+.bl .side blockquote{margin:0 0 14px;font-family:'Gowun Batang',serif;font-size:16px;line-height:1.7;color:#F0FAF8}
+.bl .side blockquote i{display:block;font-style:normal;font-family:'Noto Sans KR';font-size:13px;color:#BFE6DF;margin-top:2px}
+.bl .body{padding:26px}
+.bl .body p{margin:0 0 14px}
+.bl .pray{background:var(--soft);border-radius:14px;padding:16px 18px;font-family:'Gowun Batang',serif;font-size:16.5px}
+.bl mark{background:#FFE3D8;color:#7A2A12;border-radius:4px;padding:0 3px}
+@media(max-width:820px){.bl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="bless">
+  <div class="wrap">
+    <h2>요일별 자녀축복기도문</h2>
+    <p class="lead">부모가 자녀에게 손을 얹고 하루 한 편씩 읽어 주는 축복기도입니다. 오늘 요일이 먼저 열려요.</p>
+    <div class="days" id="days" role="group" aria-label="요일 선택"></div>
+    <div class="namebox"><label for="cname">자녀 이름</label><input id="cname" placeholder="예: 길동" autocomplete="off"><small>이름을 넣으면 기도문 속 [자녀 이름]이 바뀌어요.</small></div>
+    <div class="bl" id="bl"></div>
+  </div>
+</section>
+
+<style>
+.dept{padding:46px 0;border-top:1px solid var(--line)}
+.dept .hd{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px}
+.dept h2{color:var(--c)}
+.dept .cnt{font-weight:700;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 26px;padding:14px;background:var(--soft);border-radius:16px}
+.chips button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 14px 4px 4px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700;cursor:pointer;font-size:15px}
+.chips button:hover{border-color:var(--c)}
+.chips img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:top}
+.chips button.np{padding-left:14px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--bg);border-top:5px solid var(--c)}
+.card img{width:132px;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block;background:var(--soft)}
+.card h3{font-size:22px;font-weight:900;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+.card h3 small{font-size:13.5px;font-weight:500;color:var(--mute)}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}
+.meta span{font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--soft);color:var(--ink)}
+.meta span b{color:var(--c)}
+.card ol{margin:0;padding-left:20px;font-size:15px}
+.card li{margin:3px 0}
+.card .verse{margin-top:10px;font-size:14.5px;color:var(--mute);border-left:3px solid var(--c);padding-left:10px}
+.card .verse i{font-style:normal;font-family:'Noto Sans KR';font-size:12.5px;display:block}
+.card.hit{box-shadow:0 0 0 3px var(--hot)}
+@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.card{grid-template-columns:96px minmax(0,1fr);gap:12px}.card img{width:96px}.card h3{font-size:20px}}
+.names{margin-top:22px;padding:18px;border-radius:18px;background:var(--soft)}
+.names h3{font-size:18px;font-weight:900;margin-bottom:10px}
+.names div{display:flex;flex-wrap:wrap;gap:6px 14px;font-weight:700}
+.biz{grid-template-columns:repeat(2,minmax(0,1fr))}
+.bz{padding:18px;border:1px solid var(--line);border-radius:18px;border-top:5px solid var(--c);background:var(--bg)}
+.bz h3{font-size:21px;font-weight:900}
+.bz .kind{font-size:13.5px;color:var(--mute);margin:2px 0 8px}
+.bz dl{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 10px;margin:0 0 10px;font-size:14.5px}
+.bz dt{font-weight:700;color:var(--c)}.bz dd{margin:0;overflow-wrap:anywhere}
+.bz ol{margin:0;padding-left:20px;font-size:15px}
+.k{--c:var(--k)}.e{--c:var(--e)}.y{--c:var(--y)}.a{--c:var(--a)}.b{--c:var(--b)}
+</style>
+<main id="depts"></main>
+
+<style>
+.foot{background:var(--main);color:#DDF1ED;padding:30px 0;font-size:14px}
+.foot b{color:#fff;font-size:17px}
+.foot p{margin:6px 0}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <b>남양주 소명교회 · 담임목사 신용하</b>
+    <p>경기도 남양주시 경춘로725번길 16-8 · T. 031-567-7928</p>
+    <p>기도카드가 빠진 분이 있거나 기도제목이 바뀐 경우 각 부서에 알려 주시면 반영하겠습니다.</p>
+  </div>
+</footer>
+
+<style>
+dialog{border:0;padding:0;border-radius:22px;width:min(560px,calc(100vw - 24px));max-height:calc(100vh - 24px);background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(8,20,18,.6)}
+.dl{border-top:8px solid var(--c)}
+.dl .ph{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:22px 22px 6px}
+.dl img{width:150px;aspect-ratio:3/4;object-fit:cover;border-radius:14px;display:block}
+.dl .dp{font-weight:900;color:var(--c);font-size:14px}
+.dl h3{font-size:28px;font-weight:900;margin:2px 0 6px}
+.dl .body{padding:6px 22px 8px}
+.dl ol{margin:6px 0 0;padding-left:20px;font-size:16.5px}
+.dl li{margin:6px 0}
+.dl .verse{margin:12px 0 0;padding:12px 14px;background:var(--soft);border-radius:12px;font-size:15.5px}
+.dl .verse i{display:block;font-style:normal;font-family:'Noto Sans KR';font-size:13px;color:var(--mute)}
+.dl .bar{display:flex;gap:8px;padding:14px 22px 20px;flex-wrap:wrap}
+.dl .bar button{min-height:46px;padding:0 18px;border-radius:12px;border:0;font-weight:700;cursor:pointer;background:var(--soft);color:var(--ink)}
+.dl .bar .pr{background:var(--c);color:#fff;margin-left:auto}
+.dl .bar .am[aria-pressed=true]{background:var(--hot);color:#fff}
+@media(max-width:480px){.dl .ph{grid-template-columns:110px minmax(0,1fr)}.dl img{width:110px}.dl h3{font-size:24px}}
+</style>
+<dialog id="dlg" aria-labelledby="dlgname"><div class="dl" id="dlgin"></div></dialog>
+
+<script>
+{
+const DEPT=[
+ {id:'kinder',c:'k',name:'유치부',sp:true,lead:'아직 말씀을 배우기 시작한 어린 생명들입니다. 영적부모님과 함께 이름을 불러 기도해 주세요.'},
+ {id:'elem',c:'e',name:'유초등부',sp:true,lead:'학교와 친구 관계 속에서 믿음을 지켜 가는 초등학생 친구들의 기도제목입니다.'},
+ {id:'youth',c:'y',name:'중고등부',sp:false,lead:'진로와 입시, 정체성의 시기를 지나는 청소년들입니다. 한 사람씩 받은 말씀과 함께 기도해 주세요.'},
+ {id:'young',c:'a',name:'청년부',sp:false,lead:'학업과 일, 진로와 가정을 하나님 안에서 세워 가는 킹덤공동체 청년들의 기도제목입니다.'}
+];
+const P=[
+ ['kinder','k01','신예성','신민정·양승희 가정','김부자 권사님',['외할아버지가 예수님을 믿고 교회 가게 해주세요!','아빠 마음이 항상 평안하게 해주세요!']],
+ ['kinder','k02','이현','이동욱·장희선 가정','박순심 권사님',['하나님 지혜 안에서 건강하고 안전하게 자라도록 기도드립니다.','그 무엇보다 하나님 말씀과 진리가 인생의 중심이 되는 바른 아이가 되도록 인도해 주세요.']],
+ ['kinder','k03','김라윤','김성두·주영희 가정','이영숙 권사님',['가족들 모두 하나님의 품안에서 평온을 느끼며 살아갈 수 있기를','하나님을 사랑하고 경외하며 하나님의 말씀으로 살아가는 가족이 되기를']],
+ ['kinder','k04','이하민','이천평·박정은 가정','김은수 권사님',['하나님께 받은 사랑에 날마다 감사하는 하민이가 되게 하시고, 하나님을 사랑하는 마음을 지니고 살아가게 하시고, 하나님의 뜻대로 자라나며, 하나님의 목적에 맞게 움직이는 하나님 중심으로 살아가는 하민이가 되게 해주세요.','하나님과 친밀함 속에서 건강하고 지혜롭게 성장하게 하시고, 겸손함과 담대함으로 세상에 나아가며, 하나님의 영광을 드러내는 삶을 사는 하민이가 되게 해주세요.']],
+ ['kinder','k05','양준우','양기윤·홍서희 가정','김미선 권사님',['정신적으로, 육체적으로 건강한 자녀 되게 하옵소서','축복받는 가정이 되게 하옵소서']],
+ ['kinder','k06','이기쁨','이희성·주이슬 가정','강미숙 집사님',['기쁨이와 우리 가정을 통해서 처갓집(주걸종, 윤경옥, 주형진) 전도하여 예수님 믿고 구원 받을 수 있도록 기도해주세요.','기쁨이를 향한 하나님의 계획과 뜻이 온전하게 이루어지도록 기도해주세요.']],
+ ['kinder','k07','양은호','양기태·박경미 가정','민영숙 권사님',['가족의 사랑과 화목을 위한 기도: 바쁜 일상 속에서도 서로에게 위로와 기쁨이 되는 따뜻한 존재가 되게 해주세요.','은호의 따뜻한 마음과 지혜를 위한 기도: 아이의 마음이 사랑과 배려로 가득 차게 해주시고, 어려움 속에서도 지혜롭게 판단하고 행동할 수 있는 힘을 주세요. 세상 속에서도 올곧고 따뜻한 아이로 자라게 해주세요.']],
+ ['kinder','k08','정유찬','정진욱·박지수 가정','송금복 권사님',['유찬이 어린이집 등원하는데 아프지 않고 지금처럼 건강하게 자랄 수 있도록 해주세요.','남편 사업장에 좋은 직원들 주시고 점점 더 확장하고 잘 될 수 있도록 해주세요.']],
+ ['kinder','k09','이도윤','이용희·이은정 가정','김필연 권사님',['지금처럼 건강하며 사랑이 많은 아이로 자랄 수 있도록 기도합니다.','사람을 사랑하는 지혜, 말씀을 이해하는 지혜, 하나님을 믿는 지혜를 소유하는 도윤이가 되길 기도합니다.']],
+ ['kinder','k10','도동이','태명 · 이용희·이은정 가정','강혜경 권사님',['태중에서 아이가 기쁨으로 잘 놀게 하시고 건강하게 잘 자랄 수 있도록 해주세요.','하나님께서 출산의 전 과정을 인도하시고 안전하게 출산할 수 있도록 해주세요.']],
+ ['elem','e01','김우진','초등학교 1학년','정부용 권사님',['우리 가족들 모두 건강하게 해주세요','학교 친구들이 교회 다니게 해주세요','우진이가 하나님 잘 믿고 아빠 엄마 동생 가족구원과 지혜롭게 끝까지 신앙 잘 지키도록']],
+ ['elem','e02','신예지','초등학교 2학년','남현정 권사님',['우리 외할아버지 교회 다니게 해주세요.','친구들도 예수님 믿게 해주세요.','가족들 건강하게 해주세요.']],
+ ['elem','e03','백시온','초등학교 2학년','방영자 집사님',['옳고 그름을 판단할 수 있는 지혜를 주세요.','친구들과 사이 좋은 관계를 유지할 수 있기를 바랍니다.']],
+ ['elem','e04','이레하','초등학교 3학년','박정은 집사님',['늘 건강하고 행복하게 생활할 수 있게 해주세요.','친구들에게 좀 더 적극적으로 교회에 같이 가자고 말을 할 수 있게 해주세요.','학교에서 친구들을 이해해주고 배려해주는 선한 영향력을 펼칠 수 있는 레하가 되게 해주세요.']],
+ ['elem','e05','박소윤','초등학교 4학년','박정숙 권사님',['소윤이의 건강을 위해서 기도해주세요.']],
+ ['elem','e06','백선율','초등학교 4학년','이옥화 권사님',['피부가 빨리 낫게 해주세요.','친구들과 서로 존중하는 사이가 되길 바랍니다.']],
+ ['elem','e07','손준섭','초등학교 6학년','이정숙 권사님',['모든 삶에 우선순위가 주님이 될 수 있게 해주세요','여름 성경학교를 통해 하나님 만날 수 있게 해주세요','내년 중학교 원하는 곳이 배정되고 좋은 선생님과 좋은 친구들을 만날 수 있게 해주세요']],
+ ['elem','e08','권하은','초등학교 6학년','왕영자 권사님',['신앙 생활 끝까지 이어갈 수 있게 해주세요.','동화중학교 붙게 해주세요.','학교시험 잘 볼 수 있게 해주세요.','학교친구들이랑 잘 지내게 해주세요']],
+ ['elem','e09','이예성','초등학교 3학년','전현숙 집사님',['가족과 소통이 잘 되며, 사랑이 넘치는 관계가 되게 해 주세요.','정서적으로 안정되며, 건강하게 성장할 수 있도록 약한 곳을 하나님의 강함으로 채워 주세요.','친구와의 사이에서 배려와 협력의 관계를 만들며 밝은 마음을 가질 수 있도록 해 주세요.']],
+ ['elem','e10','이예람','초등학교 1학년','이희성 전도사님',['가족과 소통이 잘 되며, 사랑이 넘치는 관계가 되게 해 주세요.','정서적으로 안정되며, 건강하게 성장할 수 있도록 약한 곳을 하나님의 강함으로 채워 주세요.','친구와의 사이에서 배려와 협력의 관계를 만들며 밝은 마음을 가질 수 있도록 해 주세요.']],
+ ['elem','e11','김재민','초등학교 3학년','양승희 집사님',['교회에 빠지지 않고 친구들과 재미있게 다닐 수 있도록 도와주세요.','할아버지 눈 보일 수 있게 해주세요.','우리 가족 행복하게 해주세요.']],
+ ['youth','y01','김민영','고등학교 2학년','',['하나님께서 원하시는 대학에 들어가서 하나님께 영광 돌리는 꿈도 갖게 해주세요.'],['너는 마음을 다하여 여호와를 신뢰하고 네 명철을 의지하지 말라 너는 범사에 그를 인정하라 그리하면 네 길을 지도하시리라','잠언 3장 5-6절']],
+ ['youth','y02','김윤서','고등학교 2학년','',['제가 선택한 길 위에서 어떤 어려움에도 쉽게 좌절하지 않을 수 있게 도와주세요.','준비하는 모든 과정 가운데 지혜와 집중력을 주시고, 좋은 결과로 이어지게 해주세요.'],['두려워하지 말라 내가 너와 함께 함이라 놀라지 말라 나는 네 하나님이 됨이라 내가 너를 굳세게 하리라 참으로 너를 도와 주리라 참으로 나의 의로운 오른손으로 너를 붙들리라','이사야 41장 10절']],
+ ['youth','y03','박소미','고등학교 2학년','',['소미의 건강을 위해서 기도해주세요.'],['사랑하는 자여 네 영혼이 잘됨 같이 네가 범사에 잘되고 강건하기를 내가 간구하노라','요한삼서 1장 2절']],
+ ['youth','y04','이상예준','고등학교 2학년','',['대학 입시를 위해 기도해주세요.'],['아무 것도 염려하지 말고 다만 모든 일에 기도와 간구로, 너희 구할 것을 감사함으로 하나님께 아뢰라 그리하면 모든 지각에 뛰어난 하나님의 평강이 그리스도 예수 안에서 너희 마음과 생각을 지키시리라','빌립보서 4장 6-7절']],
+ ['youth','y05','손태섭','중학교 3학년','',['우리 가족 모두가 건강하고 행복하게 해주세요.'],['여호와를 경외하며 그의 길을 걷는 자마다 복이 있도다','시편 128편 1절']],
+ ['youth','y06','한재권','중학교 3학년','',['시험 성적 잘 나오게 해주세요.','가족 모두 행복하고 아프지 않게 해주세요.'],['여호와는 네게 복을 주시고 너를 지키시기를 원하며 여호와는 그의 얼굴을 네게 비추사 은혜 베푸시기를 원하며 여호와는 그 얼굴을 네게로 향하여 드사 평강 주시기를 원하노라','민수기 6장 24-26절']],
+ ['youth','y07','권하윤','중학교 2학년','',['내가 원하는 미래산업고등학교(특성화고) 진학을 위해 기도합니다.','우리 가족 건강하고 행복을 위해 기도합니다.'],['또 여호와를 기뻐하라 그가 네 마음의 소원을 네게 이루어 주시리로다 네 길을 여호와께 맡기라 그를 의지하면 그가 이루시고','시편 37편 4-5절']],
+ ['youth','y08','김예서','중학교 2학년','',['옳은 선택을 할 수 있는 분별력을 가지게 해주세요.','남 시선을 너무 의식하지 않고 내 주관을 확실히 할 수 있게 해주세요.'],['네 길을 여호와께 맡기라 그를 의지하면 그가 이루시고 네 의를 빛 같이 나타내시며 네 공의를 정오의 빛 같이 하시리로다','시편 37편 5-6절']],
+ ['youth','y09','김준영','중학교 2학년','',['하나님께서 진로를 원하시는 고등학교 갈 수 있게 해주세요','아빠가 구원 받게 해주세요'],['내가 네 갈 길을 가르쳐 보이고 너를 주목하여 훈계하리로다','시편 32편 8절']],
+ ['youth','y10','황우현','중학교 2학년','',['하나님과의 관계와 신앙을 위해 기도해주세요.','학업(8학년 학교생활 잘 하도록)과 꿈(가수, 뮤지컬배우, 스타강사)을 위해 기도해주세요.'],['내게 능력 주시는 자 안에서 내가 모든 것을 할 수 있느니라','빌립보서 4장 13절']],
+ ['youth','y11','유아인','중학교 1학년','',['현재 다니는 학교에 중2로 올라가서 댄스부 오디션에 들어가길 기도해주세요.','대학진학 예대 합격하기를 위해 기도해주세요.'],['구하라 그리하면 너희에게 주실 것이요 찾으라 그리하면 찾아낼 것이요 문을 두드리라 그리하면 너희에게 열릴 것이니 구하는 이마다 받을 것이요 찾는 이는 찾아낼 것이요 두드리는 이에게는 열릴 것이니라','마태복음 7장 7-8절']],
+ ['young','a01','강은비','','',['원수까지 사랑할 수 있는 관용을 주세요','이번년도 실습과 많은 일정들이 하나님의 계획과 사랑 안에서 잘 마무리되길']],
+ ['young','a02','김준혁','','',['성령 충만으로 살아가게 하소서','하나님의 뜻을 잘 분별하게 하소서','가정의 복음화를 허락하소서']],
+ ['young','a03','이지영','','',['하나님과의 교제시간을 더욱 늘릴 수 있도록','해야 할 일을 미루지 않고 주어진 일에 최선을 다할 수 있도록']],
+ ['young','a04','윤성화','','',['매일 성경말씀을 읽으며 하나님에 대해 깊이 알아갈 수 있도록','하나님의 뜻인지 분별하고, 민감하게 반응할 수 있도록']],
+ ['young','a05','정주용','','',['대학원 생활 잘 할 수 있도록','건강할 수 있도록']],
+ ['young','a06','조영은','','',['국시 합격 기원','앞으로 하는 일 다 잘되게 해주세요']],
+ ['young','a07','조상희','','',['자주 아프지 않고 건강하게 해주세요','앞으로 준비하고 있는 일들이 헛되지 않고 잘 되게 해주세요']],
+ ['young','a08','변형주','','',['하나님께서 짝 지어주신 사람과 결혼할 수 있도록','하나님을 더욱 사랑할 수 있도록']],
+ ['young','a09','김예림','','',['진로문제(보육교사 일을 계속할지, 경호원 일을 할지 고민)','지금 다니는 어린이집에 아이들이 들어올 수 있도록, 8월 둘째 주 대체교사 구할 수 있도록']],
+ ['young','a10','황정현','','',['올해도 건강하게 2025년도 잘 마무리할 수 있게 해주세요.','아직 한국에 적응 중인데, 적응도 빨리 잘 할 수 있게 해주세요.']],
+ ['young','a11','권민정','','',['우리 가족 건강 (깜이 포함)','새로운 일을 시작할 수 있는 용기와 지혜, 그리고 끝까지 해낼 수 있는 꾸준한 추진력을 주시도록']],
+ ['young','a12','서지훈','','',['가족 모두 주일마다 교회 나올 수 있도록','어려운 일 당할 때 원망과 불평이 아니라 감사하는 마음이 자연스럽게 나올 수 있도록']],
+ ['young','a13','서지성','','',['이직하고자 하는 업계(액셀러레이터/창업보육 기관) 쪽으로 잘 이직할 수 있도록','요즘 일상에서 사소한 걸로도 화가 자주 나는데 마음이 평안하도록']],
+ ['young','a14','황시현','','',['항상 기쁨으로 하나님을 섬기기','학교생활 꾸준히 열심히 하기']]
+].map(([d,id,name,sub,sp,pr,v])=>({d,id,name,sub,sp,pr,v}));
+const YOUNG_ALL='황시현 윤상현 이상예찬 황정현 강은비 권형운 김경은 김민주 박지민 이지영 조영은 강희윤 김상영 예하성 정주용 윤성화 조상희 고선영 박준희 김준혁 장무영 박종훈 서지성 정유리 조원영 김예림 권민지 서지훈 권민정 변형주'.split(' ');
+const BIZ=[
+ ['작은별 어린이집','어린이집 · 체험학습, 특성화·특별활동(영어, 체육, 음악), 학부모 참여수업, 지역사회 연계활동','남현정 권사님','남양주시 도농로 중촌2길 4','031-551-0116 / 010-7106-9942',['인성교육을 잘 하는 어린이집','하나님의 사람으로 성장하도록 기도하는 어린이집','미래세대를 이끌어갈 인재로 성장하는 어린이집']],
+ ['DB손해보험','보험','김부자 권사님','남양주시 충일아파트 902호','010-7331-5883',['10년 넘게 사명 감당할 수 있게 해주신 선교헌신 앞으로도 계속 할 수 있도록','건강과 축복 주실 수 있도록 기도 부탁 드려요.']],
+ ['태양씽크','싱크·주방가구','양송수 장로님','남양주시 경춘로 784번길 12','010-9037-9557',['하나님이 간섭하시고 사용하시는 사업장이 되게 하옵소서','모든 거래처와 화합하며 그리스도의 향기를 나타내는 사업장이 되게 하옵소서']],
+ ['부동산','부동산','이광희 장로님','','010-3897-8992',['선교 사명 감당하도록 물질의 통로로 사용하여 주시옵소서']],
+ ['삼아기업','골프장 인력관리업','이영숙 권사님','경기도 양평군 양서면 복개길5번길 14-11 나동 303호','010-4161-1880',['현장에서 일하시는 분들 안전사고 없이 건강하도록','좋은 직원분들 만나도록']],
+ ['엄마애밥상','일반 요식업','김신자 권사님','남양주시 경춘로 1292-3','010-8981-9408',['점심손님 60명 이상 채워지도록','저녁 손님 삼겹살팀 다섯 상차림 이상 채워지도록']],
+ ['쌀맛나는세상','쌀 · 잡곡 · 각종 김치 · 고춧가루(국산·수입) 등','권주현 집사님','경기도 구리시 수택천로25번길 29 1층','010-9694-8860',['미수 없는 거래처 확보','안정적인 자금 확보']],
+ ['WLY코리아','수입, 수출, 건설, 외국인력관리 등','주승종 장로님','남양주시 경춘로725번길 56-6','010-2217-4287',['문제 해결을 위한 자금 확보','하나님의 일을 하는 기업']],
+ ['상원씽크','“하나님께 쓰임 받는 기업이 되자”','김에스더 권사님','남양주시 와부읍 월문리 309-7','010-3210-9406',['남편이 믿음이 있게 해주세요','주님께 쓰임 받는 기업이 되게 해주세요']],
+ ['(주)흄텍','친환경 불연 내·외장재 마감재 생산, 학교·관공서·병원 등 납품 설치','이상철 장로님','경기도 포천시 군내면 반월산성로 317번길 141-13','1551-2565',['임직원 안전사고 없이 작업할 수 있도록','특허 침해 관련 문제 해결과 신제품 런칭을 잘 할 수 있도록']],
+ ['고기랑국시랑','생고기 외 국수 전문점','김정숙 집사님','남양주시 홍유릉로 327','010-6678-0243',['안전하게 일을 하며 사고가 일어나지 않도록, 언제나 꾸준히 손님이 많이 오도록']],
+ ['안나잉관','베트남 현지 쌀국수','김소현 집사님','남양주시 다산 지금로 202 현대테라타워 지하1층 19호·20호','010-3862-1991',['좋은 소문이 많이 나서 손님이 많이 찾아오도록','하나님께서 성장하는 기업으로 도와주셔서 모든 영광을 하나님께 드릴 수 있도록']],
+ ['별빛피아노음악학원','피아노 학원','박지영 자매님','남양주시 다산동 3136','010-6659-5804',['60명의 원생이 채워질 수 있도록','학원 운영하는 데 체력적으로 지치지 않을 수 있도록']],
+ ['스텐스타이어&디테일링','타이어, 휠, 오일 등 자동차 관련 모든 것','정진욱·박지수 가정','남양주시 와부읍 월문천로 179-1','031-577-5778 / 010-5778-6343',['직원들 좋은 관계로 오랫동안 근무할 수 있도록','지금처럼 항상 매장이 바쁘고 활기 넘칠 수 있도록 기도해주세요']],
+ ['흥운목장','남양주에서 젖소를 기르며 우유를 생산하는 낙농기업','이동욱 집사님','남양주시 화도읍 녹촌로 175-38','010-5955-0343',['이 목장이 생명을 살리는 터전이 되게 하시고, 일하는 모든 손길마다 안전과 건강이 있도록 지켜주시옵소서. 저와 직원의 노동이 공의롭고 정직하게 사용되도록 도와주옵소서.','가축들의 건강과 질병과 사고로부터 보호하여 주소서. 낙농을 통한 공급과 나눔의 사역이 이웃에게 복이 되게 하여주세요. 함께 일하는 이들과 좋은 협력과 평강이 있도록 하시고, 경제적으로도 안정되게 하셔서 서울우유 조합원으로서의 사명도 충실히 감당할 수 있게 하소서.','하나님께 영광을 돌리는 목장, 생명과 이웃을 살리는 농장, 후손에게도 물려줄 수 있는 복된 땅이 되도록 인도하여 주시옵소서.']],
+ ['쌤플(SSample)','3D 배경 제작 디자인, 온라인 3D 강의 등','박경미 집사님','남양주시 경춘로 784번길 12, 2층','010-3882-9216',['사업 확장과 고객 연결을 위한 지혜와 인도: 쌤플의 3D 배경 제작 및 온라인 강의 콘텐츠가 더 많은 사람들에게 닿고, 필요로 하는 고객과 자연스럽게 연결될 수 있도록 인도해 주세요.','팀의 건강과 창의성, 그리고 프로젝트 진행의 은혜: 함께 일하는 모든 팀원이 건강하고, 지속적인 창의력과 협력 안에서 프로젝트들이 은혜롭게 진행될 수 있도록 지켜 주세요.']],
+ ['YS GLOBAL','섬유업체, 원단 및 의류부자재를 브랜드에 납품','신민정 집사님','남양주시 다산순환로 20 다산현대 프리미엄캠퍼스 D동 417호','010-3890-2710',['주님이 주님의 나라에 사용하는 기업체가 되기를','바나이 소명교회를 건축하는 기업이 되고, 소명교회와 바나이 소명교회 미래세대를 위해 한치도 오차 없이 사명을 다하는 기업이 되기를']],
+ ['동양생명보험','보험','김은수 권사님','서울특별시 강동구 천호대로 1077, 이스트센트럴타워 7층','010-3431-1711',['사람에게 유익이 되는 직업이며 사람들에게 도움 되고 유익한 사람이 되기를']],
+ ['새로나물산(주)','채소류, 서류 및 향신작물류 도매업','박창식 집사님','구리농수산물도매시장','010-6636-3667',['이 사업장을 위해서 중보기도 부탁드립니다.']],
+ ['청림교육컨설팅센터','개인마다 가지고 있는 특별한 재능과 흥미를 바탕으로 진로를 설계하고, 탁월한 공부습관과 ‘The Dream’을 성공적으로 돕는 전문 기관','이희성 전도사님','남양주시 진접읍 해밀예당1로 40 10층','010-9799-5490',['성경적인 진로 상담과 교육을 통해 청소년과 청년들에게 실제적인 도움을 주며, 한 사람을 온전한 그리스도의 제자로 세우는 일에 쓰임 받을 수 있도록','학교, 기업, 교회 등에서 성경적인 진로 심리학 강의를 통해 삶에 용기와 위로를 주며, 하나님의 영광을 나타낼 수 있도록']]
+].map(([n,k,rep,ad,tel,pr])=>({n,k,rep,ad,tel,pr}));
+const FIVE=[
+ ['진리 수호와 신앙의 자유를 지키는 세대가 되도록','진리를 알지니 진리가 너희를 자유롭게 하리라','요한복음 8:32',['포괄적 차별금지법, 동성애 옹호 문화 등 성경적 진리를 훼손하는 흐름에 흔들리지 않도록','공교육, 미디어, 사회 전반 속에서 믿음을 지키는 담대한 세대가 되도록','신앙의 자유가 보장되는 법과 제도가 유지되도록']],
+ ['반기독교 사상과 이념으로부터 보호되도록','너희는 이 세대를 본받지 말고 오직 마음을 새롭게 함으로 변화를 받아','로마서 12:2',['기독교를 배척하고 왜곡하는 사상(사회주의, 다원주의, 인본주의)으로부터 분별할 수 있는 영적 지혜가 있도록','복음의 진리 안에서 생각하고 행동하는 기독교 세계관을 갖도록','교회와 가정이 진리의 교육장소로 회복되도록']],
+ ['음란과 중독문화에서 거룩함을 지키는 세대가 되도록','하나님의 뜻은 이것이니 너희의 거룩함이라 곧 음란을 버리고','데살로니가전서 4:3',['스마트폰, SNS, 영상물 등을 통한 음란함과 중독에서 벗어나 거룩한 삶을 살도록','성 정체성 혼란의 유혹에서 자유하게 하시고','영과 육이 깨끗한 하나님의 성전으로 자라나도록']],
+ ['복음으로 통일된 대한민국, 선교하는 민족이 되도록','그 막대기들을 서로 합하여 하나가 되게 하라 네 손에서 둘이 하나가 되리라','에스겔 37:17',['분단된 한반도가 복음으로 통일되어 민족과 열방을 섬기는 선교한국으로 세워지도록','북한의 억눌린 믿음의 형제자매들에게 자유와 복음의 문이 열리도록','미래세대가 통일의 주역이자 선교의 용사로 자라도록']],
+ ['교회와 가정이 미래세대를 위한 영적 요람이 되도록','우리가 이를 그들의 자손에게 숨기지 아니하고 여호와의 영예와 그의 능력과 그가 행하신 기이한 사적을 후대에 전하리로다','시편 78:4',['부모 세대와 교회가 말씀과 기도로 미래세대를 세우는 사명을 감당하도록','예배와 기도, 제자양육, 삶의 본이 회복되도록','한 아이도 잃지 않고 하나님 품 안에서 자라나도록']]
+];
+const BL=[
+ {d:'월',t:'정체성',h:'나는 하나님의 자녀입니다',
+  o:['사랑하는 @아, 오늘도 하나님의 사랑 안에서 너를 안수하며 축복의 기도를 드린다. 너는 하나님의 형상대로 지음 받은 특별한 존재야. 이 세상의 그 어떤 평가나 기준보다도 더 확실한 것은 너는 하나님의 자녀라는 진리란다.'],
+  v:[['내가 너를 모태에 짓기 전에 너를 알았고 네가 배에서 나오기 전에 너를 성별하였고','예레미야 1:5'],['그러나 너희는 택하신 족속이요 왕 같은 제사장들이요 거룩한 나라요 그의 소유가 된 백성이니','베드로전서 2:9']],
+  b:['하나님은 너를 지으시고 너를 통해 하실 일을 이미 준비해 두셨어. 너는 아무도 흉내 낼 수 없는 하나님의 걸작품이란다.','세상이 너를 흔들지라도 너의 정체성이 하나님 안에서 굳게 서 있기를 원한다. 사람의 인정이 아닌, 하나님의 사랑 안에서 자존감을 갖기를 축복해. 말씀으로 너의 마음을 새기고, 기도로 하나님의 뜻을 붙들며 너 자신을 귀하게 여기기를 간절히 기도한다.'],
+  p:'하나님 아버지, 우리 @이 언제 어디서나 “나는 하나님의 자녀입니다”라고 고백하게 하소서. 세상의 기준이 아닌 하늘의 시선으로 자신을 바라보게 하시고, 당당하고 담대하게 그 길을 걷게 하소서. 예수님의 이름으로 축복하고 기도합니다. 아멘.'},
+ {d:'화',t:'만남',h:'복된 만남이 있는 삶',
+  o:['사랑하는 @아, 오늘도 너의 삶을 향한 하나님의 선한 인도하심을 구하며 기도한다. 사람은 혼자 살 수 없고, 누구를 만나느냐에 따라 인생의 방향이 달라지기도 한단다. 그래서 복된 만남은 하나님께서 주시는 큰 선물이야.'],
+  v:[['지혜로운 자와 동행하면 지혜를 얻고 미련한 자와 사귀면 해를 받느니라','잠언 13:20'],['철이 철을 날카롭게 하는 것 같이 사람이 그의 친구의 얼굴을 빛나게 하느니라','잠언 27:17']],
+  b:['하나님께서 너에게 진실한 친구, 신앙 안에서 함께 자랄 수 있는 동역자를 보내주시기를 기도해. 네가 누구를 만나든 영향 받는 사람이 아니라, 선한 영향력을 주는 사람이 되기를 바란다.','선생님을 통해 지혜를 배우고, 친구를 통해 사랑을 나누고, 때로는 어려운 관계 속에서도 하나님의 뜻을 발견하게 되길 축복한다. 또한, 너 스스로가 누군가에게 복된 만남이 되는 사람이 되기를 소망한다. 겸손하고 따뜻한 말과 행동으로 사람들을 살리는 자녀가 되도록 성령님께서 너의 인격과 태도를 인도하시기를 기도한다.'],
+  p:'하나님 아버지, 우리 @의 모든 만남을 주관하여 주시고, 사람을 만나는 모든 순간마다 하나님의 지혜와 분별력을 주옵소서. 사람 속에서 주님의 뜻을 발견하고, 복의 통로가 되게 하소서. 예수님의 이름으로 축복하고 기도합니다. 아멘.'},
+ {d:'수',t:'비전',h:'하나님의 꿈을 향한 발걸음',
+  o:['사랑하는 @아, 하나님께서는 너의 삶을 통해 이루실 크고 놀라운 계획을 가지고 계시단다. 너는 결코 우연히 이 땅에 태어난 존재가 아니야. 하나님의 뜻 안에서 특별한 사명을 가지고 보내진 존재임을 기억하자.'],
+  v:[['여호와의 말씀이니라 너희를 향한 나의 생각을 내가 아나니 평안이요 재앙이 아니니라 너희에게 미래와 희망을 주는 것이니라','예레미야 29:11'],['사람이 마음으로 자기의 길을 계획할지라도 그의 걸음을 인도하는 자는 여호와시니라','잠언 16:9']],
+  b:['비전은 멀리 있는 것이 아니라, 오늘 하루의 태도 속에서 자라나는 거란다. 작은 일에 충성할 때 하나님은 큰 것을 맡기신다고 하셨지. 무엇을 하든 하나님께 묻고, 그분의 음성에 귀 기울이며 나아가기를 기도해. 세상의 소리에 휘둘리지 않고, 하나님이 보여주시는 길을 따라 걷는 믿음의 자녀가 되기를 축복한다.','아빠와 엄마는 너의 꿈을 응원하지만, 그보다 더 중요한 건 하나님께서 주신 비전을 따라 살아가는 것이란다. 세상적 성공이 아닌, 하나님의 뜻에 순종하며 사는 것이 가장 위대한 인생이야.'],
+  p:'하나님 아버지, 우리 @에게 비전을 분명히 보게 하시고, 그 꿈을 향해 한 걸음 한 걸음 나아가게 하옵소서. 마음에 두신 소원을 말씀과 기도로 분별하게 하시고, 하나님 나라를 위한 도구로 자라나게 하옵소서. 예수님의 이름으로 축복하고 기도합니다. 아멘.'},
+ {d:'목',t:'믿음',h:'흔들림 없는 믿음의 사람',
+  o:['사랑하는 @아, 오늘도 하나님께 너의 믿음을 위해 기도하며 너를 안수한다. 믿음은 단순한 감정이 아니라, 하나님을 바라보는 눈이고 보이지 않는 약속을 붙드는 능력이란다.'],
+  v:[['믿음은 바라는 것들의 실상이요 보이지 않는 것들의 증거니','히브리서 11:1'],['믿음이 없이는 하나님을 기쁘시게 하지 못하나니','히브리서 11:6']],
+  b:['세상은 자꾸 눈에 보이는 것을 믿으라고 말하지만, 하나님은 보이지 않아도 신뢰하라고 말씀하셔. 기도응답이 늦어 보여도 낙심하지 말고, 하나님은 항상 너를 보고 계신다는 사실을 잊지 말자.','믿음은 위기 속에서 자라고, 흔들리는 순간에 단단해진단다. 힘들어도 말씀을 손에서 놓지 말고, 기도의 줄을 놓지 않도록 훈련하자. 네 안에 거짓 없는 믿음이 자라고, 너를 보는 이들에게도 믿음의 향기가 퍼져가기를 축복해.'],
+  p:'하나님 아버지, 우리 @에게 흔들리지 않는 믿음을 주소서. 환경이 아니라 말씀을 따라 살게 하시고, 고난 속에서도 예수님을 끝까지 신뢰하게 하소서. 어린 시절부터 하나님과 동행하는 믿음의 사람이 되게 하시고, 끝까지 주님 편에 서는 자녀로 자라나게 하옵소서. 예수님의 이름으로 축복하고 기도합니다. 아멘.'},
+ {d:'금',t:'감사',h:'모든 순간, 감사하는 마음',
+  o:['사랑하는 @아, 하루를 마무리하며 가장 먼저 떠오르는 단어가 바로 ‘감사’였으면 좋겠어. 감사는 하나님을 기쁘시게 하는 마음이자, 모든 좋은 일들의 출발점이란다.'],
+  v:[['범사에 감사하라 이것이 그리스도 예수 안에서 너희를 향하신 하나님의 뜻이니라','데살로니가전서 5:18'],['감사함으로 그의 문에 들어가며 찬송함으로 그의 궁정에 들어가서 그에게 감사하며 그의 이름을 송축할지어다','시편 100:4']],
+  b:['감사는 형편이 좋아서 하는 것이 아니라, 하나님이 항상 선하시다는 것을 믿기 때문에 나오는 고백이야. 작은 일 하나에도 하나님을 바라보며 감사하는 눈을 갖게 되기를 기도한다.','친구와의 하루, 선생님의 말씀, 가족의 품… 이 모든 것이 하나님의 은혜임을 알고, 그 사랑 안에서 날마다 기뻐하길 바란다. 감사하는 마음은 너를 밝고 따뜻하게 만들고, 다른 사람에게도 기쁨을 나눌 수 있는 힘이 된단다.'],
+  p:'하나님 아버지, 우리 @의 마음에 감사가 끊이지 않게 하시고, 어떤 상황에서도 ‘감사합니다’라는 고백이 먼저 나오게 하소서. 입술로만이 아니라 삶으로 감사하는 자녀가 되게 하시고, 감사함으로 하나님을 높이며 살아가게 하옵소서. 예수님의 이름으로 축복하고 기도합니다. 아멘.'},
+ {d:'토',t:'고난',h:'고난 속에도 함께하시는 하나님',
+  o:['사랑하는 @아, 고난은 누구에게나 찾아오지만, 믿음의 사람은 고난을 두려워하지 않는단다. 왜냐하면, 하나님이 그 가운데 함께하시기 때문이야.'],
+  v:[['다만 이뿐 아니라 우리가 환난 중에도 즐거워하나니 이는 환난은 인내를, 인내는 연단을, 연단은 소망을 이루는 줄 앎이로다','로마서 5:3-4'],['내가 환난 중에서 여호와께 아뢰며 나의 하나님께 부르짖었더니 그가 그의 성전에서 내 소리를 들으심이여','시편 18:6']],
+  b:['인생의 어느 순간에도 고난을 피할 수는 없어. 하지만 그 순간 너를 붙들어 주시는 하나님을 꼭 기억하자. 눈물이 날 때도 하나님은 너의 기도를 듣고 계시고, 너의 한숨마저도 외면하지 않으신단다.','고난은 너를 약하게 만들지 않아. 오히려 너를 단단하게 하고, 깊은 사람으로 만들어줄 거야. 그 시간을 통해 하나님과 더 가까워지고, 다른 사람을 위로할 수 있는 따뜻한 사람이 되기를 축복한다.'],
+  p:'하나님 아버지, 우리 @이 고난 속에서 주님을 더욱 깊이 만나게 하소서. 낙심하지 않게 하시고, 어둠 속에서도 빛을 보는 눈을 허락하옵소서. 눈물의 씨앗이 기쁨의 열매로 바뀌는 날을 믿음으로 기다리게 하소서. 예수님의 이름으로 축복하고 기도합니다. 아멘.'},
+ {d:'주일',t:'성장',h:'하나님 안에서 자라나는 자녀',
+  o:['사랑하는 @아, 오늘도 너의 자라남을 위해 하나님께 감사하며 기도한다. 너의 키가 자라고 몸이 자라는 것도 기쁨이지만, 그보다 더 귀한 것은 네 마음과 믿음이 자라나는 거야.'],
+  v:[['예수는 지혜와 키가 자라가며 하나님과 사람에게 더욱 사랑스러워 가시더라','누가복음 2:52'],['오직 사랑 안에서 참된 것을 하여 범사에 그에게까지 자랄지라 그는 머리니 곧 그리스도라','에베소서 4:15']],
+  b:['하루하루가 똑같이 보여도, 그 안에는 작은 성장이 담겨 있어. 기도의 깊이도, 말씀을 대하는 태도도 조금씩 자라고 있는 거란다. 스스로 하나님과 교제하는 시간이 많아지고, 선하고 바른 선택을 할 수 있는 지혜가 자라나기를 기도한다.','네가 살아가는 모든 순간이 성장의 시간임을 잊지 말고, 실수하더라도 다시 일어나며 배워가기를 바란다. 하나님 안에서 건강하게, 밝게, 곧게 자라기를 축복한다.'],
+  p:'하나님 아버지, 우리 @이 예수님처럼 지혜와 키가 함께 자라나게 하소서. 하나님의 말씀 안에서 인격과 신앙이 성장하게 하시고, 다른 사람을 존중하고 사랑하는 자녀로 자라나게 하소서. 예수님의 이름으로 축복하고 기도합니다. 아멘.'}
+];
+
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ko=(a,b)=>a.localeCompare(b,'ko');
+const dep=id=>DEPT.find(x=>x.id===id);
+const img=p=>`${p.id}.jpg`;
+const byDept=id=>P.filter(p=>p.d===id).sort((a,b)=>ko(a.name,b.name));
+
+/* hero */
+$('mosaic').innerHTML=P.filter((p,i)=>i%2===0).concat(P[1]).slice(0,24).map(p=>`<button type="button" data-id="${p.id}" aria-label="${esc(p.name)} 기도카드"><img src="${img(p)}" alt="" loading="lazy"></button>`).join('');
+
+/* five */
+$('five').innerHTML=FIVE.map((f,i)=>`<article class="pc"><span class="n">${i+1}</span><h3>${esc(f[0])}</h3><p class="verse" style="margin:0">“${esc(f[1])}”<i>${esc(f[2])} (개역개정)</i></p><ul>${f[3].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></article>`).join('');
+
+/* blessing */
+const hasB=s=>{const c=s.charCodeAt(s.length-1);return c>=0xAC00&&c<=0xD7A3&&(c-0xAC00)%28!==0};
+function fill(t,n){
+  return esc(t).replace(/@(아|이|의|에게)?/g,(m,suf)=>{
+    suf=suf||'';
+    if(!n)return `<mark>[자녀 이름]${suf}</mark>`;
+    const b=hasB(n),N=esc(n);
+    const o={'아':b?N+'아':N+'야','이':b?N+'이':N,'의':b?N+'이의':N+'의','에게':b?N+'이에게':N+'에게','':N}[suf];
+    return `<mark>${o}</mark>`;
+  });
+}
+let day=(new Date().getDay()+6)%7;
+function drawDays(){$('days').innerHTML=BL.map((x,i)=>`<button type="button" data-d="${i}" aria-pressed="${i===day}"><b>${x.d}</b><span>${x.t}</span></button>`).join('')}
+function drawBless(){
+  const x=BL[day],n=$('cname').value.trim();
+  $('bl').innerHTML=`<div class="side"><span class="tag">${x.d}${x.d==='주일'?'':'요일'} · ${x.t}</span><h3>“${x.h}”</h3>${x.v.map(v=>`<blockquote>“${esc(v[0])}”<i>${esc(v[1])}</i></blockquote>`).join('')}</div>
+  <div class="body">${x.o.map(t=>`<p>${fill(t,n)}</p>`).join('')}${x.b.map(t=>`<p>${fill(t,n)}</p>`).join('')}<p class="pray">${fill(x.p,n)}</p></div>`;
+}
+drawDays();drawBless();
+$('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;day=+b.dataset.d;drawDays();drawBless()});
+$('cname').addEventListener('input',drawBless);
+
+/* departments */
+const card=(p,c)=>`<article class="card ${c}" id="c-${p.id}">
+ <img src="${img(p)}" alt="${esc(p.name)} 사진" loading="lazy">
+ <div><h3>${esc(p.name)}${p.sub?`<small>${esc(p.sub)}</small>`:''}</h3>
+ ${p.sp?`<div class="meta"><span>영적부모 <b>${esc(p.sp)}</b></span></div>`:'<div style="height:8px"></div>'}
+ <ol>${p.pr.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
+ ${p.v?`<p class="verse">“${esc(p.v[0])}”<i>${esc(p.v[1])}</i></p>`:''}</div></article>`;
+let html=DEPT.map(d=>{
+  const L=byDept(d.id);
+  return `<section class="dept ${d.c}" id="${d.id}"><div class="wrap">
+   <div class="hd"><h2>${d.name}</h2></div>
+   <p class="lead">${d.lead}</p>
+   <div class="chips" aria-label="${d.name} 이름">${L.map(p=>`<button type="button" data-id="${p.id}"><img src="${img(p)}" alt="">${esc(p.name)}</button>`).join('')}</div>
+   <div class="cards">${L.map(p=>card(p,d.c)).join('')}</div>
+   ${d.id==='young'?`<div class="names"><h3>함께 이름을 불러 주세요 · 청년부 ${YOUNG_ALL.length}명</h3><div>${[...YOUNG_ALL].sort(ko).map(n=>`<span>${esc(n)}</span>`).join('')}</div></div>`:''}
+  </div></section>`;
+}).join('');
+const B=[...BIZ].sort((a,b)=>ko(a.n,b.n));
+html+=`<section class="dept b" id="biz"><div class="wrap"><div class="hd"><h2>실업인회</h2></div>
+ <p class="lead">일터를 선교지로 섬기는 성도님들의 사업장입니다. 사업장이 하나님께 쓰임 받고 미래세대를 섬기는 통로가 되도록 기도해 주세요.</p>
+ <div class="chips">${B.map((b,i)=>`<button type="button" class="np" data-biz="${i}">${esc(b.n)}</button>`).join('')}</div>
+ <div class="cards biz">${B.map((b,i)=>`<article class="bz b" id="bz-${i}"><h3>${esc(b.n)}</h3><p class="kind">${esc(b.k)}</p><dl><dt>대표자</dt><dd>${esc(b.rep)}</dd>${b.ad?`<dt>주소</dt><dd>${esc(b.ad)}</dd>`:''}<dt>연락처</dt><dd>${esc(b.tel)}</dd></dl><ol>${b.pr.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></article>`).join('')}</div>
+ </div></section>`;
+$('depts').innerHTML=html;
+
+/* dialog */
+let cur=null;const prayed=new Set();
+try{JSON.parse(localStorage.getItem('fg-prayed')||'[]').forEach(x=>prayed.add(x))}catch(e){}
+function open(id){
+  const p=P.find(x=>x.id===id);if(!p)return;cur=p;const d=dep(p.d),L=byDept(p.d),i=L.indexOf(p);
+  const box=$('dlgin');box.className='dl '+d.c;
+  box.innerHTML=`<div class="ph"><img src="${img(p)}" alt="${esc(p.name)} 사진"><div><span class="dp">${d.name} · ${i+1}/${L.length}</span><h3 id="dlgname">${esc(p.name)}</h3>${p.sub?`<div style="color:var(--mute);font-size:14.5px">${esc(p.sub)}</div>`:''}${p.sp?`<div class="meta"><span>영적부모 <b>${esc(p.sp)}</b></span></div>`:''}</div></div>
+  <div class="body"><strong>기도제목</strong><ol>${p.pr.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>${p.v?`<p class="verse">“${esc(p.v[0])}”<i>${esc(p.v[1])}</i></p>`:''}</div>
+  <div class="bar"><button type="button" data-go="-1" aria-label="이전 사람">‹ 이전</button><button type="button" data-go="1" aria-label="다음 사람">다음 ›</button><button type="button" class="am" aria-pressed="${prayed.has(p.id)}">${prayed.has(p.id)?'기도했어요 ✓':'아멘, 기도했어요'}</button><button type="button" class="pr" data-close>닫기</button></div>`;
+  const dl=$('dlg');if(!dl.open){try{dl.showModal()}catch(e){dl.setAttribute('open','')}}
+}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-id]');if(t&&!t.closest('dialog')){open(t.dataset.id);return}
+  const z=e.target.closest('[data-biz]');if(z){const el=$('bz-'+z.dataset.biz);el.scrollIntoView({block:'center'});el.classList.add('hit');setTimeout(()=>el.classList.remove('hit'),1600)}
+});
+$('dlg').addEventListener('click',e=>{
+  const dl=$('dlg');
+  if(e.target===dl||e.target.closest('[data-close]')){dl.close();return}
+  const g=e.target.closest('[data-go]');
+  if(g&&cur){const L=byDept(cur.d);open(L[(L.indexOf(cur)+ +g.dataset.go+L.length)%L.length].id);return}
+  if(e.target.closest('.am')&&cur){prayed.has(cur.id)?prayed.delete(cur.id):prayed.add(cur.id);try{localStorage.setItem('fg-prayed',JSON.stringify([...prayed]))}catch(e){}open(cur.id)}
+});
+$('dlg').addEventListener('keydown',e=>{if(!cur)return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const L=byDept(cur.d);open(L[(L.indexOf(cur)+(e.key==='ArrowRight'?1:-1)+L.length)%L.length].id)}});
+
+/* search */
+$('q').addEventListener('keydown',e=>{
+  if(e.key!=='Enter')return;const q=e.target.value.trim();if(!q)return;
+  const p=P.find(x=>x.name.includes(q));
+  if(p){open(p.id);return}
+  const i=B.findIndex(b=>b.n.includes(q)||b.rep.includes(q));
+  if(i>=0){const el=$('bz-'+i);el.scrollIntoView({block:'center'});el.classList.add('hit');setTimeout(()=>el.classList.remove('hit'),1600)}
+});
+
+/* nav highlight */
+const links=[...document.querySelectorAll('.nav a')];
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
+['pray5','bless',...DEPT.map(d=>d.id),'biz'].forEach(id=>io.observe($(id)));
+
+/* export */
+addEventListener('claude:export',e=>e.detail.setRows('#depts',[
+  ...P.map(p=>({'부서':dep(p.d).name,'이름':p.name,'정보':p.sub,'영적부모':p.sp,'기도제목':p.pr.map((x,i)=>`${i+1}. ${x}`).join(' '),'말씀':p.v?`${p.v[0]} (${p.v[1]})`:''})),
+  ...B.map(b=>({'부서':'실업인회','이름':b.n,'정보':`${b.k} / 대표자 ${b.rep} / ${b.ad} / ${b.tel}`,'영적부모':'','기도제목':b.pr.map((x,i)=>`${i+1}. ${x}`).join(' '),'말씀':''}))
+]));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#cname').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
