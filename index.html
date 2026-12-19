@@ -29,10 +29,10 @@ html{scroll-padding-top:76px;scroll-behavior:smooth}
 
 <style>
 .hero{background:var(--main);color:#fff;padding:34px 0 34px;overflow:hidden}
-.hero .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:end}
+.hero .top{display:block}
 .hero small{font-weight:700;color:#BFE6DF;font-size:15px}
 .hero h1{font-size:clamp(32px,5.2vw,52px);font-weight:900;color:#fff;margin:6px 0 12px;line-height:1.08}
-.hero p{margin:0;color:#DDF1ED;max-width:560px}
+.hero p{margin:0;color:#DDF1ED;max-width:680px}
 .hero .verse{margin-top:16px;font-size:16px;color:#fff;border-left:3px solid #FFB199;padding-left:12px}
 .hero .verse b{display:block;font-family:'Noto Sans KR',sans-serif;font-size:13px;color:#BFE6DF;font-weight:500;margin-top:4px}
 .mosaic{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;align-self:stretch;align-content:end}
@@ -54,7 +54,6 @@ html{scroll-padding-top:76px;scroll-behavior:smooth}
         <p>한 사람, 한 이름을 위한 중보기도. 부서를 고르고 이름을 누르면 기도카드가 열리고, 아래로 내리면 모든 기도제목을 차례로 볼 수 있어요.</p>
         <p class="verse">“모든 기도와 간구를 하되 항상 성령 안에서 기도하고 이를 위하여 깨어 구하기를 항상 힘쓰며 여러 성도를 위하여 구하라”<b>에베소서 6장 18절</b></p>
       </div>
-      <div class="mosaic" id="mosaic" aria-label="기도 대상 사진"></div>
     </div>
   </div>
 </header>
@@ -343,7 +342,6 @@ const img=p=>`${p.id}.jpg`;
 const byDept=id=>P.filter(p=>p.d===id).sort((a,b)=>ko(a.name,b.name));
 
 /* hero */
-$('mosaic').innerHTML=P.filter((p,i)=>i%2===0).concat(P[1]).slice(0,24).map(p=>`<button type="button" data-id="${p.id}" aria-label="${esc(p.name)} 기도카드"><img src="${img(p)}" alt="" loading="lazy"></button>`).join('');
 
 /* five */
 $('five').innerHTML=FIVE.map((f,i)=>`<article class="pc"><span class="n">${i+1}</span><h3>${esc(f[0])}</h3><p class="verse" style="margin:0">“${esc(f[1])}”<i>${esc(f[2])}</i></p><ul>${f[3].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></article>`).join('');
