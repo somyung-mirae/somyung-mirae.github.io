@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>남양주 소명교회 MBTI 가이드</title>
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://somyung-mirae.github.io/mbti/">
+<meta property="og:title" content="남양주 소명교회 MBTI 가이드">
+<meta property="og:description" content="3분 MBTI 간이 검사 + 16가지 유형 완벽 가이드">
+<meta property="og:image" content="https://somyung-mirae.github.io/mbti/thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="claude:search" content="교회 성도를 위한 MBTI 16가지 성격유형 안내 페이지입니다. 유형을 누르면 설명, 강점과 약점, 진로 분야, 닮은 성경 인물, 잘 맞는 교제 유형, 직장 시너지 유형, 이해가 더 필요한 유형을 볼 수 있습니다. 20문항 간이 검사로 유형을 확인할 수 있고, 관리자가 반영한 공동체의 유형별 비율이 막대그래프로 보입니다. 유형별 전도 축제 섬김 포인트도 담겨 있습니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#13151C);--soft:light-dark(#F4F6FB,#1C1F29);--line:light-dark(#DCE1EC,#2E3342);--ink:light-dark(#18202E,#ECEFF5);--mute:light-dark(#4D5768,#A9B1C1);--main:light-dark(#2448C9,#8FA6FF);--hot:light-dark(#E2552F,#FF8A66);--sj:light-dark(#2563C9,#7FA9F5);--sp:light-dark(#C2541B,#F39A62);--nf:light-dark(#16806E,#5FD1B9);--nt:light-dark(#6A45C2,#B49BFF)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Noto Sans KR',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;margin:0;font-weight:900;letter-spacing:-0.02em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+button,input,select{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--main);color:#fff;padding:40px 0 34px}
+.hero h1{font-size:clamp(32px,5.4vw,52px);color:#fff}
+.hero p{margin:10px 0 0;max-width:640px;color:#E4E9FF;font-size:17px}
+.hero .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px;margin-bottom:24px}
+.hero .chip{background:#fff;color:#1B2B6B;font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px}
+.groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.grp{background:rgba(255,255,255,.1);border-radius:16px;padding:12px}
+.grp h2{font-size:15px;color:#fff;margin:2px 2px 10px;font-weight:700}
+.grp .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tc{all:unset;cursor:pointer;background:#fff;color:#18202E;border-radius:12px;padding:10px 12px;min-height:86px;display:flex;flex-direction:column;gap:2px;border-top:6px solid var(--c);transition:transform .15s}
+.tc:hover{transform:translateY(-3px)}
+.tc:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.tc b{font-size:21px;font-weight:900;letter-spacing:.03em;color:var(--c2)}
+.tc span{font-size:13px;color:#4D5768;line-height:1.35}
+.tc i{font-style:normal;font-size:12.5px;font-weight:700;color:#18202E;margin-top:auto}
+@media(max-width:900px){.groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.groups{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>남양주 소명교회 MBTI 가이드</h1>
+        <p>나를 알고, 서로를 세우는 16가지 이야기. 유형을 누르면 강점과 약점, 진로, 닮은 성경 인물, 잘 맞는 관계까지 자세히 볼 수 있어요.</p>
+      </div>
+      <span class="chip">남양주 소명교회 · 제작 청년부</span>
+    </div>
+    <div class="groups" id="groups"></div>
+  </div>
+</header>
+
+<style>
+.quiz{padding:44px 0}
+.quiz h2{font-size:clamp(26px,3.6vw,36px)}
+.quiz .lead{color:var(--mute);margin:6px 0 18px}
+.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.qs fieldset{border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:0}
+.qs legend{font-weight:700;font-size:15px;padding:0 4px}
+.qs label{display:flex;align-items:center;gap:10px;font-weight:400;font-size:15px;margin:4px 0;min-height:36px;cursor:pointer}
+.qs input{width:20px;height:20px;flex:none;accent-color:var(--main)}
+.qbar{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:18px}
+.qbar .btn{width:auto;padding:0 28px;margin:0}
+.res{margin-top:18px;border-radius:18px;background:var(--main);color:#fff;padding:20px 22px;display:none;flex-wrap:wrap;align-items:center;gap:16px;justify-content:space-between}
+.res .ty{display:block;font-size:44px;font-weight:900;letter-spacing:.05em;line-height:1.2}
+.res .acts{display:flex;flex-wrap:wrap;gap:8px}
+.res .card2{flex:1 1 100%;display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:18px;align-items:start;background:rgba(255,255,255,.12);border-radius:14px;padding:14px}
+.res .card2 img{width:100%;border-radius:12px;display:block;background:#fff}
+.res .card2 p{margin:0 0 8px;font-size:14.5px}
+.res textarea{width:100%;min-height:96px;border-radius:10px;border:0;padding:10px;font:inherit;font-size:14px;color:#18202E;background:#fff;resize:vertical}
+.nmrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
+.nmrow label{margin:0}
+.nmrow input{max-width:260px}
+@media(max-width:640px){.res .card2{grid-template-columns:minmax(0,1fr)}}
+.res a,.res button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:12px;background:#fff;color:#1B2B6B;font-weight:700;text-decoration:none;border:0;cursor:pointer}
+@media(max-width:780px){.qs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="quiz" id="test">
+  <div class="wrap">
+    <h2>간이 검사 해 보기</h2>
+    <p class="lead">20문항에서 평소의 나와 더 가까운 쪽을 골라 주세요. 정답은 없으니 먼저 떠오르는 쪽으로!</p>
+    <form id="qf"><div class="qs" id="qs"></div>
+      <div class="qbar"><button class="btn" type="submit">결과 보기</button><button class="btn" type="reset" style="background:var(--soft);color:var(--ink)">다시 하기</button><span id="qm" role="status" style="font-weight:700"></span></div>
+    </form>
+    <div class="res" id="res" aria-live="polite"></div>
+  </div>
+</section>
+
+<style>
+.map{padding:44px 0;background:var(--soft)}
+.map h2{font-size:clamp(26px,3.6vw,36px)}
+.map .lead{color:var(--mute);margin:6px 0 20px}
+.mgrid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:22px;align-items:start}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{font-size:19px;margin-bottom:12px}
+label{display:block;font-size:14px;font-weight:700;margin:12px 0 6px}
+input,select{width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 12px;background:var(--bg);color:var(--ink)}
+.btn{margin-top:14px;width:100%;height:48px;border:0;border-radius:12px;background:var(--hot);color:#fff;font-weight:900;cursor:pointer}
+.btn:disabled{opacity:.6;cursor:default}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.msg{font-size:14px;font-weight:700;margin-top:10px;min-height:1.4em}
+.big{display:flex;align-items:baseline;gap:8px;margin-bottom:14px}
+.big b{font-size:40px;font-weight:900;color:var(--main)}
+.dims{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.dim{font-size:13px}
+.dim .bar{display:flex;height:26px;border-radius:8px;overflow:hidden;margin-top:4px;background:var(--soft)}
+.dim .bar span{display:flex;align-items:center;padding:0 8px;color:#fff;font-weight:700;font-size:12.5px;white-space:nowrap}
+.rows{display:flex;flex-direction:column;gap:6px}
+.row{all:unset;cursor:pointer;display:grid;grid-template-columns:56px minmax(0,1fr) 92px;align-items:center;gap:10px;font-size:14px;padding:3px 4px;border-radius:8px}
+.row:hover{background:var(--soft)}
+.row b{font-weight:900;color:var(--c2)}
+.row .t{height:20px;background:var(--soft);border-radius:6px;overflow:hidden}
+.row .t span{display:block;height:100%;background:var(--c);border-radius:6px}
+.row em{font-style:normal;text-align:end;color:var(--mute);font-size:13px}
+@media(max-width:780px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="map" id="our">
+  <div class="wrap">
+    <h2>우리 교회 MBTI 지도</h2>
+    <p class="lead">우리 교회 공동체에 어떤 유형이 얼마나 있는지 함께 볼 수 있어요. 유형을 누르면 같은 유형의 성도님들도 보여요.</p>
+    <div class="mgrid">
+      <div>
+      <div class="card" id="info">
+        <h3>내 유형 등록하는 방법</h3>
+        <ol style="margin:0;padding-left:20px"><li>위의 <a href="#test" style="color:var(--main)">간이 검사</a>로 내 유형을 확인해요.</li><li>결과 화면을 <b>캡처</b>해요.</li><li>캡처한 사진을 이름과 함께 <b>이희성 전도사님께 카톡으로</b> 보내요.</li><li>전도사님이 확인한 뒤 우리 교회 MBTI 지도에 등록해 드려요!</li></ol>
+        <p class="note">이미 정식 검사 결과가 있다면 그 결과 화면을 보내 주셔도 돼요.</p>
+      </div>
+      </div>
+      <div class="card">
+        <div class="big"><b id="tot">0</b><span>명이 함께했어요</span></div>
+        <div class="dims" id="dims"></div>
+        <div class="rows" id="rows"></div>
+        <p class="note" id="st">불러오는 중…</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.hc{padding:44px 0;background:var(--hot);color:#fff}
+.hc h2{font-size:clamp(26px,3.6vw,36px);color:#fff}
+.hc p.lead{margin:6px 0 18px;color:#FFF1EC;max-width:720px}
+.hcg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.hcg div{background:#fff;color:#18202E;border-radius:16px;padding:16px}
+.hcg h3{font-size:18px;color:var(--c)}
+.hcg p{margin:6px 0 0;font-size:14.5px;color:#4D5768}
+@media(max-width:900px){.hcg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.hcg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hc" id="haengchuk">
+  <div class="wrap">
+    <h2>행축 사역, 유형마다 빛나는 자리가 있어요</h2>
+    <p class="lead">행축은 ‘행복한 사람들의 축제’, 한 영혼의 구원을 위한 자리예요. 유형별 상세 화면의 ‘행축 사역에서 빛나는 나’도 확인해 보세요.</p>
+    <div class="hcg">
+      <div style="--c:#2563C9"><h3>현실형 (ST)</h3><p>명단·등록·현장 운영, 영상·음향·장비, 길거리 전도</p></div>
+      <div style="--c:#C2541B"><h3>돌봄형 (SF)</h3><p>식사·물품 준비, 새가족 환영과 정착 돌봄, 찬양·파티 진행</p></div>
+      <div style="--c:#16806E"><h3>소통형 (NF)</h3><p>태신자를 위한 중보기도, 진심 어린 1:1 대화와 초청 편지</p></div>
+      <div style="--c:#6A45C2"><h3>분석형 (NT)</h3><p>행축 기획과 전도 전략, 신앙에 대한 친구들의 질문에 차분히 답하기</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{padding:44px 0}
+.how h2{font-size:clamp(26px,3.6vw,36px);margin-bottom:18px}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.four>div{border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.four h3{font-size:20px;color:var(--main)}
+.four .q{margin:0;font-size:16px;font-weight:700;color:var(--ink)}
+.four .o{display:flex;align-items:flex-start;gap:10px;background:var(--soft);border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.5}
+.four .o b{flex:none;width:30px;height:30px;border-radius:8px;background:var(--main);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
+.four .o+.o b{background:var(--hot)}
+@media(max-width:900px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.four{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--soft);padding:28px 0 36px;font-size:14px;color:var(--mute)}
+footer blockquote{margin:0 0 12px;font-family:'Noto Serif KR',serif;font-size:17px;color:var(--ink)}
+</style>
+<section class="how">
+  <div class="wrap">
+    <h2>네 글자는 이렇게 읽어요</h2>
+    <div class="four">
+      <div><h3>E 외향 · I 내향</h3><p class="q">에너지를 어디서 얻나요?</p><div class="o"><b>E</b><span>사람들과 어울리며 힘이 나요</span></div><div class="o"><b>I</b><span>혼자만의 시간에 충전돼요</span></div></div>
+      <div><h3>S 감각 · N 직관</h3><p class="q">정보를 어떻게 받아들이나요?</p><div class="o"><b>S</b><span>지금의 사실과 경험을 봐요</span></div><div class="o"><b>N</b><span>숨은 의미와 가능성을 봐요</span></div></div>
+      <div><h3>T 사고 · F 감정</h3><p class="q">무엇으로 결정하나요?</p><div class="o"><b>T</b><span>논리와 원칙을 따져요</span></div><div class="o"><b>F</b><span>관계와 마음을 먼저 생각해요</span></div></div>
+      <div><h3>J 판단 · P 인식</h3><p class="q">어떻게 생활하나요?</p><div class="o"><b>J</b><span>계획하고 정리된 게 편해요</span></div><div class="o"><b>P</b><span>유연하고 열린 게 편해요</span></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <blockquote>“몸은 하나인데 많은 지체가 있고 몸의 지체가 많으나 한 몸임과 같이 그리스도도 그러하니라” <small>고린도전서 12:12</small></blockquote>
+    이 페이지는 공식 MBTI® 검사가 아니며, 서로를 이해하기 위한 참고 자료예요. 유형 간의 관계 설명과 성경 인물 연결은 서로를 이해하고 대화를 나누기 위한 것으로, 사람은 유형보다 훨씬 크고 하나님 안에서 계속 자라 갑니다. · 남양주 소명교회 · 제작 청년부
+  </div>
+</footer>
+
+<style>
+dialog{border:0;padding:0;width:min(860px,100%);max-height:92vh;border-radius:22px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(10,14,30,.55)}
+.dh{background:var(--c);color:#fff;padding:22px 24px 20px;position:sticky;top:0;z-index:1}
+.dh .x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.2);color:#fff;font-size:24px;cursor:pointer}
+.dh h2{font-size:clamp(34px,6vw,48px);color:#fff;letter-spacing:.04em}
+.dh p{margin:4px 0 0;font-size:18px;font-weight:700;color:#fff}
+.dh .our{margin-top:10px;display:inline-block;background:#fff;color:#18202E;font-size:14px;font-weight:700;padding:5px 12px;border-radius:999px}
+.db{padding:20px 24px 26px;display:grid;gap:16px}
+.db h3{font-size:17px;margin-bottom:8px;color:var(--c2)}
+.db p{margin:0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.box{background:var(--soft);border-radius:14px;padding:14px 16px}
+.box ul{margin:0;padding-left:18px}
+.box li{margin:2px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.pair{display:grid;gap:8px}
+.pr{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;align-items:start}
+.pr a{display:inline-flex;justify-content:center;align-items:center;min-height:36px;border-radius:10px;font-weight:900;color:#fff;background:var(--pc);text-decoration:none;letter-spacing:.03em}
+.pr span{font-size:14.5px}
+.names{display:flex;flex-wrap:wrap;gap:6px}
+.names span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:14px;display:inline-flex;align-items:center;gap:4px}
+.names button{border:0;background:none;color:var(--hot);cursor:pointer;font-size:16px;line-height:1;padding:2px 4px}
+.verse{font-family:'Noto Serif KR',serif;font-size:16.5px}
+@media(max-width:640px){.two{grid-template-columns:minmax(0,1fr)}dialog{max-height:100vh;border-radius:0}}
+</style>
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+
+<script>
+{
+const G={ST:['현실형','사실과 논리로 섬기는 실무가','--sj'],SF:['돌봄형','사람과 현장을 따뜻하게 돌보는 섬김이','--sp'],NF:['소통형','마음과 의미로 사람을 잇는 사람','--nf'],NT:['분석형','원리와 전략을 탐구하는 사람','--nt']};
+const T={
+ISTJ:{g:'ST',n:'청지기형 원칙주의자',d:'조용하고 신중하며 맡은 일을 끝까지 책임지는 사람이에요. 사실과 경험을 중시하고 약속과 질서를 소중히 여겨, 공동체의 든든한 기둥이 됩니다. 말보다 행동으로 신뢰를 쌓아요.',s:['책임감이 강하고 약속을 꼭 지켜요','꼼꼼하고 정확하게 일을 처리해요','현실적인 판단과 계획성이 있어요','한결같이 성실해요'],w:['갑작스러운 변화나 즉흥적인 상황이 스트레스예요','융통성이 부족해 보일 수 있어요','감정 표현이 서툴러 차갑게 오해받기도 해요','남에게도 높은 기준을 기대하곤 해요'],c:['공무원','회계·재무','법무·감사','엔지니어','군·경찰 간부','의료기사','행정·인사','데이터 관리'],f:'정해진 경건 습관(QT, 기도 시간)을 꾸준히 지키는 힘이 큰 강점이에요. 성실함 위에 ‘은혜’를 누리는 여유를 더할 때 더 깊어져요.',b:['느헤미야','느헤미야 2–6장','무너진 예루살렘 성벽을 철저한 조사와 계획, 역할 분담으로 52일 만에 다시 세웠어요.'],l:[['ESFP','밝고 즉흥적인 ESFP가 일상에 활력을 주고, ISTJ의 안정감은 ESFP에게 든든한 쉼이 돼요.'],['ESTP','현실 감각을 공유하면서도 ESTP의 모험심이 새로운 경험을 열어 줘요.']],k:[['ESTJ','체계와 실행을 함께 중시해 일정과 품질을 확실히 챙겨요.'],['ENTP','ENTP가 새 아이디어를 내면 ISTJ가 실현 가능한 계획으로 다듬어요.']],x:[['ENFP','계획형 ISTJ와 자유로운 ENFP는 생활 리듬이 정반대라 서로 답답할 수 있어요. 방식의 차이를 ‘틀림’이 아닌 ‘다름’으로 봐 주세요.'],['INFP','사실 중심의 피드백이 가치와 감정을 중시하는 INFP에게는 상처로 느껴질 수 있어요. 마음을 먼저 물어봐 주세요.']]},
+ISFJ:{g:'SF',n:'따뜻한 섬김이',d:'다른 사람의 필요를 세심하게 기억하고 조용히 채워 주는 사람이에요. 성실하고 헌신적이며, 눈에 띄지 않는 자리에서 공동체를 따뜻하게 지탱해요.',s:['세심한 배려와 기억력','헌신적이고 성실해요','곁에 있으면 안정감을 줘요','실질적인 도움을 잘 줘요'],w:['거절을 어려워해 일이 쌓이곤 해요','자기 필요를 뒤로 미뤄요','비판의 말을 오래 마음에 담아 둬요','갑작스러운 변화가 부담스러워요'],c:['간호사','초등·유아 교사','사회복지사','약사','사서','인사·총무','치위생사','상담·행정 지원'],f:'섬김의 은사가 큰 유형이에요. 나 역시 하나님께 사랑받는 존재임을 기억하고, 쉼을 누리는 것이 성장 포인트예요.',b:['룻','룻기 1–4장','시어머니 나오미 곁을 끝까지 지키며 “어머니의 하나님이 나의 하나님”이라고 고백한 신실함의 사람이에요.'],l:[['ESFP','ESFP의 밝은 에너지가 ISFJ를 웃게 하고, ISFJ의 세심함이 ESFP를 안정시켜요.'],['ESTP','현실 감각을 공유하고, ESTP의 추진력이 ISFJ의 망설임을 덜어 줘요.']],k:[['ESFJ','사람을 챙기는 마음이 같아 팀 분위기와 돌봄이 탁월해요.'],['ISTJ','꼼꼼함과 성실함이 만나 실수 없는 실무 팀이 돼요.']],x:[['ENTP','토론과 도전을 즐기는 ENTP의 말투가 ISFJ에게는 공격처럼 느껴질 수 있어요.'],['INTP','논리 중심이고 감정 표현이 적은 INTP와는 서로의 마음을 읽기 어려워 오해가 생기기 쉬워요.']]},
+INFJ:{g:'NF',n:'통찰하는 상담자',d:'사람의 마음과 상황 이면을 깊이 읽어 내는 통찰가예요. 조용하지만 확고한 가치관이 있고, 의미 있는 일과 깊은 관계를 추구해요.',s:['깊은 공감과 통찰','비전과 의미를 보는 눈','진심 어린 조언','원칙과 신념의 일관성'],w:['완벽주의로 쉽게 지쳐요','속마음을 잘 드러내지 않아요','갈등을 참다가 갑자기 관계의 문을 닫기도 해요','이상과 현실의 차이에 실망하곤 해요'],c:['상담사·심리치료사','목회·선교','작가','교사·교수','사회복지','HR·조직개발','UX 리서처','NGO 활동가'],f:'기도와 묵상 속에서 하나님을 깊이 만나는 유형이에요. 혼자 짊어지지 말고 공동체에 마음을 여는 것이 성장 포인트예요.',b:['예레미야','예레미야 1장, 20장','민족의 아픔에 함께 울며 깊은 소명을 품었던 ‘눈물의 선지자’예요.'],l:[['ENFP','따뜻한 열정의 ENFP가 INFJ의 마음을 편안하게 열어 줘요.'],['ENTP','아이디어 대화가 끝없이 이어지는 지적인 케미가 있어요.']],k:[['ENTJ','INFJ의 비전과 사람 이해에 ENTJ의 실행력이 더해져 큰 그림이 현실이 돼요.'],['ISTJ','이상을 구체적인 일정과 절차로 바꿔 주는 든든한 파트너예요.']],x:[['ESTP','즉흥적이고 행동 중심인 ESTP와는 대화 속도와 관심사가 달라 지치기 쉬워요.'],['ESTJ','효율과 규칙을 앞세운 ESTJ의 직설이 INFJ에게 상처가 될 수 있어요.']]},
+INTJ:{g:'NT',n:'비전의 설계자',d:'큰 그림을 보고 장기 전략을 세우는 설계자예요. 독립적이고 분석적이며, 높은 기준으로 목표를 향해 꾸준히 나아가요.',s:['전략적·장기적 사고','독립성과 결단력','복잡한 문제를 분석하는 힘','높은 기준과 끈기'],w:['감정 표현이 적어 차갑게 보일 수 있어요','다른 사람의 비효율에 답답해해요','고집이 세 보일 수 있어요','혼자 다 하려고 해요'],c:['전략기획','연구원·과학자','개발자·아키텍트','컨설턴트','투자분석가','전문의','변리사','대학교수'],f:'신앙을 깊이 이해하고 체계화하는 힘이 강점이에요. 머리의 확신이 마음의 신뢰와 관계로 이어질 때 더 풍성해져요.',b:['요셉','창세기 41장','바로의 꿈을 해석하고, 7년 풍년과 7년 흉년을 대비하는 나라의 전략을 세운 총리예요.'],l:[['ENFP','ENFP의 따뜻함과 유쾌함이 INTJ의 세계를 넓혀 줘요.'],['ENTP','아이디어와 토론으로 서로를 자극하는 지적 동반자예요.']],k:[['ENTJ','비전(INTJ)과 추진력(ENTJ)이 만나 속도와 완성도가 모두 높아요.'],['ISTJ','전략을 정확한 실행으로 옮겨 줘요.']],x:[['ESFP','즉흥적인 ESFP와 계획형 INTJ는 서로를 ‘가볍다’, ‘딱딱하다’로 오해하기 쉬워요.'],['ESFJ','관계와 분위기를 중시하는 ESFJ에게 INTJ의 직설적인 효율이 서운함으로 다가갈 수 있어요.']]},
+ISTP:{g:'ST',n:'침착한 해결사',d:'문제를 직접 손으로 만지며 해결하는 실용가예요. 말수는 적지만 위기 상황에서 침착하고, 효율적인 방법을 빠르게 찾아내요.',s:['위기에 강한 침착함','손재주와 기술 이해','효율적인 문제 해결','독립적이고 유연해요'],w:['감정 표현과 나눔이 적어요','장기 계획이나 약속이 부담스러워요','관심 없는 일엔 무심해 보여요','갑자기 혼자만의 시간이 필요해요'],c:['엔지니어','정비·기술직','파일럿','소방·응급구조','IT 보안·네트워크','개발자','운동선수·트레이너','공예가'],f:'말보다 ‘손’으로 섬기는 유형이에요. 예배 음향·영상, 시설 섬김에서 빛나요. 마음을 나누는 연습이 성장 포인트예요.',b:['브살렐','출애굽기 31:1–5','하나님의 영으로 지혜와 기술을 받아 성막의 정교한 기구들을 만든 장인이에요.'],l:[['ESFJ','따뜻하게 챙겨 주는 ESFJ가 무뚝뚝함을 녹이고, ISTP는 현실 문제를 척척 해결해요.'],['ESTJ','현실 감각을 공유하며 역할 분담이 깔끔해요.']],k:[['ESTP','빠른 판단과 실행력이 만나 현장 대응이 탁월해요.'],['INTJ','INTJ의 설계를 ISTP가 실제로 작동하게 만들어요.']],x:[['ENFJ','감정 나눔과 깊은 대화를 원하는 ENFJ에게 ISTP의 무심함이 서운할 수 있어요.'],['INFJ','의미와 감정을 중시하는 INFJ와는 대화의 결이 달라 오해가 생기기 쉬워요.']]},
+ISFP:{g:'SF',n:'온화한 예술가',d:'따뜻하고 겸손하며 자기만의 감성을 지닌 사람이에요. 지금 이 순간의 아름다움을 느끼고, 말보다 행동과 작품으로 마음을 표현해요.',s:['따뜻한 공감과 친절','뛰어난 미적 감각','유연하고 수용적이에요','꾸밈없는 진정성'],w:['갈등을 피하고 속으로 삭여요','자기 생각을 표현하는 걸 미뤄요','계획과 마감 관리가 약할 수 있어요','비판에 예민해요'],c:['디자이너','사진·영상','음악·예술','간호·물리치료','요리사·파티시에','플로리스트','동물 관련 직업','작업치료사'],f:'찬양과 예술로 하나님을 예배하는 데 은사가 있어요. 내 목소리를 공동체에 내는 용기가 성장 포인트예요.',b:['베다니의 마리아','요한복음 12:1–8','값비싼 향유를 예수님께 부으며, 말 대신 행동으로 사랑을 표현했어요.'],l:[['ENFJ','ENFJ의 따뜻한 리드가 ISFP를 편안하게 하고, ISFP의 진심이 ENFJ를 채워 줘요.'],['ESFJ','서로를 세심히 챙기는 안정적인 관계예요.']],k:[['ESTJ','ESTJ가 구조와 일정을 잡아 주면 ISFP의 감각이 결과물의 완성도를 높여요.'],['ENFP','아이디어(ENFP)와 감각적인 표현(ISFP)이 만나 창의적인 결과물이 나와요.']],x:[['ENTJ','목표와 효율을 앞세우는 ENTJ의 속도와 직설이 ISFP에게 압박으로 느껴질 수 있어요.'],['INTJ','분석적이고 미래 중심인 INTJ와 감성·현재 중심의 ISFP는 대화가 엇갈리기 쉬워요.']]},
+INFP:{g:'NF',n:'진심의 이상주의자',d:'깊은 가치와 진심을 품은 사람이에요. 조용하지만 마음속 신념이 뚜렷하고, 사람과 세상이 더 아름다워지기를 꿈꿔요.',s:['깊은 공감과 진정성','풍부한 상상력과 글솜씨','가치 중심의 신념','다른 사람의 가능성을 믿어 줘요'],w:['현실적인 일 처리를 미루곤 해요','상처를 오래 품어요','비판을 나 전체에 대한 공격으로 받아들여요','이상과 현실 사이에서 자책해요'],c:['작가·카피라이터','상담사','교사','디자이너','사회복지·NGO','콘텐츠 기획','심리학자','번역가'],f:'하나님과의 깊고 진실한 관계를 갈망하는 유형이에요. 감정의 기복 속에서도 말씀이라는 닻을 붙드는 것이 성장 포인트예요.',b:['사도 요한','요한일서 4:7–21','‘예수께서 사랑하시는 제자’로, 사랑의 본질을 깊이 묵상하고 기록했어요.'],l:[['ENFJ','ENFJ의 따뜻한 격려가 INFP의 가능성을 끌어내요.'],['ENTJ','ENTJ의 실행력과 INFP의 깊이가 서로를 보완해요.']],k:[['ENFJ','사람 중심의 가치를 공유하며 비전을 함께 현실로 만들어요.'],['ISTJ','INFP의 아이디어에 ISTJ가 기한과 절차를 더해 끝까지 완성해요.']],x:[['ESTJ','규칙과 효율 중심의 ESTJ 방식이 INFP에게는 통제로 느껴질 수 있어요.'],['ESTP','현실·행동 중심의 ESTP와는 대화의 깊이와 속도가 달라 서로 지치기 쉬워요.']]},
+INTP:{g:'NT',n:'호기심 많은 탐구자',d:'원리와 ‘왜?’를 끝까지 파고드는 논리적인 탐구자예요. 독창적인 아이디어가 많고, 지적인 대화에서 생기를 얻어요.',s:['뛰어난 논리·분석력','독창적인 아이디어','객관적이고 공정한 시각','깊은 집중력'],w:['실행과 마무리가 약할 수 있어요','감정 표현이 서툴러요','일상적인 일을 소홀히 해요','생각이 많아 결정이 늦어요'],c:['연구원','개발자·데이터 사이언티스트','수학·과학자','철학·신학 연구','건축가','분석가','게임 기획','발명가'],f:'질문을 통해 믿음이 단단해지는 유형이에요. 의심도 정직하게 하나님 앞에 가져가면 깊은 확신이 돼요.',b:['솔로몬','열왕기상 4:29–34, 전도서','지혜를 구했고, 자연과 인생의 원리를 탐구하며 잠언과 전도서를 남겼어요.'],l:[['ENTJ','ENTJ의 추진력이 INTP의 아이디어를 세상 밖으로 꺼내 줘요.'],['ENFJ','ENFJ의 따뜻함이 INTP의 감정 세계를 열어 줘요.']],k:[['ENTP','아이디어 브레인스토밍 최강 조합이에요.'],['ESTJ','INTP의 설계를 ESTJ가 일정과 실행으로 마무리해요.']],x:[['ESFJ','정서적인 교류와 배려를 중시하는 ESFJ에게 INTP의 무심함과 논리는 차갑게 느껴질 수 있어요.'],['ISFJ','전통과 안정을 중시하는 ISFJ와 끝없이 질문하는 INTP는 서로를 이해하는 데 시간이 필요해요.']]},
+ESTP:{g:'ST',n:'행동하는 도전가',d:'생각보다 몸이 먼저 움직이는 현장형 리더예요. 에너지 넘치고 재치 있으며, 위기 상황에서 빠르게 판단하고 행동해요.',s:['빠른 판단과 실행력','위기 대처 능력','사교적이고 유쾌해요','현실 감각과 협상력'],w:['충동적으로 결정하곤 해요','장기 계획과 인내가 부족해요','감정을 깊이 다루는 대화가 어려워요','규칙을 답답해해요'],c:['영업·마케팅','창업가','응급의료·경찰·소방','스포츠·트레이너','이벤트 기획','부동산·투자','현장 관리자','방송인'],f:'행동하는 믿음의 사람이에요. 전도와 아웃리치에서 빛나요. 잠잠히 하나님 앞에 머무는 묵상 훈련이 성장 포인트예요.',b:['베드로','마태복음 14:28–31','물 위를 걷겠다고 먼저 뛰어든 사람. 넘어져도 다시 일어나 초대 교회의 기둥이 되었어요.'],l:[['ISFJ','ISFJ의 세심한 배려가 ESTP의 쉼터가 되고, ESTP는 ISFJ에게 새로운 경험을 선물해요.'],['ISTJ','현실 감각을 공유하면서 서로의 속도를 보완해요.']],k:[['ISTP','현장 문제 해결에 최적의 콤비예요.'],['ESTJ','실행력과 관리력이 만나 결과를 빠르게 만들어요.']],x:[['INFJ','깊은 의미와 감정 대화를 원하는 INFJ와는 리듬이 달라 서로 지칠 수 있어요.'],['INFP','감정을 섬세하게 다루는 INFP에게 ESTP의 직설이 상처가 될 수 있어요.']]},
+ESFP:{g:'SF',n:'분위기 메이커',d:'어디서나 웃음과 활력을 가져오는 사람이에요. 지금 이 순간을 즐기며, 사람들과 함께하는 경험에서 에너지를 얻어요.',s:['밝고 긍정적인 에너지','뛰어난 친화력','현장 적응력','사람들을 즐겁게 하는 표현력'],w:['장기 계획과 재정 관리가 약해요','지루한 일을 미뤄요','갈등과 무거운 대화를 피해요','즉흥적으로 결정하곤 해요'],c:['공연·방송','이벤트·관광','서비스·호텔','유치원 교사','영업','패션·뷰티','스포츠 강사','SNS 크리에이터'],f:'기쁨으로 예배하는 유형이에요. 찬양팀, 새가족 환영에서 빛나요. 감정이 가라앉을 때도 말씀을 붙드는 꾸준함이 성장 포인트예요.',b:['미리암','출애굽기 2:4–8, 15:20–21','모세와 아론의 누나예요. 홍해를 건넌 뒤 소고를 잡고 여인들과 함께 춤추며 하나님을 찬양했어요.'],l:[['ISFJ','ISFJ의 따뜻한 안정감이 ESFP의 든든한 집이 돼요.'],['ISTJ','ISTJ의 계획성이 ESFP의 즉흥성을 균형 있게 잡아 줘요.']],k:[['ESFJ','사람을 모으고 분위기를 만드는 행사·환영 사역의 드림팀이에요.'],['ISTJ','ESFP가 사람을 모으면 ISTJ가 꼼꼼히 마무리해요.']],x:[['INTJ','분석·계획형 INTJ와 즉흥·감각형 ESFP는 서로의 방식을 이해하기 어려워요.'],['INTP','논리 중심의 INTP와 경험 중심의 ESFP는 관심사가 엇갈리기 쉬워요.']]},
+ENFP:{g:'NF',n:'설레는 열정가',d:'새로운 가능성과 사람에게 설레는 열정가예요. 아이디어가 넘치고 따뜻하며, 주변 사람들에게 용기와 영감을 줘요.',s:['창의적인 아이디어','따뜻한 공감과 격려','사람을 연결하는 힘','열정과 낙관'],w:['시작은 많고 마무리가 약해요','일정과 세부 관리가 서툴러요','감정 기복이 있어요','지루함을 못 견뎌요'],c:['기획·마케팅','광고·콘텐츠 크리에이터','상담·코칭','교사·강사','기자·작가','사회적기업','배우·방송','HR'],f:'하나님 안에서 가능성을 꿈꾸는 비전의 사람이에요. 감정에 따라 흔들리지 않도록 꾸준한 경건 루틴을 세우는 것이 성장 포인트예요.',b:['다윗','사무엘하 6:14–15, 시편','언약궤 앞에서 힘을 다해 춤추고, 기쁨과 눈물을 시로 노래한 열정의 예배자예요.'],l:[['INFJ','깊이 있는 INFJ가 ENFP의 열정에 방향을 잡아 줘요.'],['INTJ','INTJ의 안정적인 계획성이 ENFP의 아이디어를 현실로 만들어요.']],k:[['ISTJ','ENFP의 아이디어에 ISTJ의 실행·관리가 더해져 끝까지 가는 프로젝트가 돼요.'],['ENTJ','비전에 추진력이 더해져 큰일을 해내요.']],x:[['ESTJ','규칙과 절차를 중시하는 ESTJ와 자유로운 ENFP는 일하는 방식이 정반대라 부딪히기 쉬워요.'],['ISTP','감정 표현이 적은 ISTP에게 ENFP는 ‘관심 없나?’ 하는 서운함을 느끼기 쉬워요.']]},
+ENTP:{g:'NT',n:'아이디어 토론가',d:'새로운 생각과 토론을 즐기는 발명가예요. 재치 있고 도전적이며, 기존 방식에 질문을 던지며 더 나은 길을 찾아요.',s:['기발한 발상','빠른 두뇌 회전과 말솜씨','변화와 도전에 강해요','문제를 여러 각도에서 봐요'],w:['반복적인 일을 싫어해요','마무리와 세부사항을 소홀히 해요','논쟁이 상대에게 공격처럼 느껴질 수 있어요','약속을 가볍게 바꾸곤 해요'],c:['창업가','기획·전략','변호사','마케터','개발자·PM','컨설턴트','기자·PD','발명가·연구원'],f:'질문과 토론으로 진리를 탐구하는 유형이에요. 지적인 확신을 넘어 겸손히 순종하는 자리가 성장 포인트예요.',b:['바울','사도행전 17:16–34','아테네 아레오바고에서 철학자들과 토론하며 ‘알지 못하는 신’을 소재로 복음을 전한 개척자예요.'],l:[['INFJ','INFJ의 깊이와 통찰이 ENTP의 아이디어에 의미를 더해요.'],['INTJ','지적인 대화가 끝나지 않는 조합이에요.']],k:[['ISTJ','ENTP가 판을 벌이면 ISTJ가 꼼꼼히 완성해요.'],['INTP','함께라면 아이디어 실험실이 돼요.']],x:[['ISFJ','안정과 배려를 중시하는 ISFJ에게 ENTP의 도전적인 말투가 상처가 될 수 있어요.'],['ESFJ','조화를 중시하는 ESFJ는 ENTP의 ‘반대를 위한 반대’에 지칠 수 있어요.']]},
+ESTJ:{g:'ST',n:'체계를 세우는 관리자',d:'목표를 정하고 체계를 세워 사람들을 이끄는 실무형 리더예요. 책임감이 강하고 결단력 있으며, 일이 되게 만드는 사람이에요.',s:['조직력과 리더십','결단력과 실행력','책임감과 성실함','명확한 소통'],w:['고집스럽고 통제적으로 보일 수 있어요','감정보다 효율을 앞세워요','새로운 방식에 저항하곤 해요','직설적인 말이 상처를 줄 수 있어요'],c:['경영·관리자','공무원·행정','군 간부','회계·금융','프로젝트 매니저','법조','학교 행정','물류·생산 관리'],f:'공동체를 질서 있게 세우는 은사가 있어요. 규칙보다 사람의 마음을 먼저 보는 연습이 성장 포인트예요.',b:['모세','출애굽기 18:13–26','장인 이드로의 조언을 받아 천부장·백부장 등 조직을 세워 이스라엘 백성을 이끌었어요.'],l:[['ISTP','실용적이고 묵묵한 ISTP와 역할 분담이 깔끔해요.'],['ISFP','ISFP의 온화함이 ESTJ의 긴장을 풀어 줘요.']],k:[['ISTJ','체계와 성실함의 끝판왕 조합이에요.'],['ENTP','ENTP의 혁신 아이디어를 ESTJ가 현실로 만들어요.']],x:[['INFP','가치와 감정 중심의 INFP에게 ESTJ의 효율 중심 지시는 압박으로 느껴질 수 있어요.'],['ENFP','자유로운 ENFP와는 규칙과 일정 문제로 자주 부딪힐 수 있어요.']]},
+ESFJ:{g:'SF',n:'하나 되게 하는 돌봄이',d:'사람을 챙기고 공동체를 하나로 묶는 사람이에요. 따뜻하고 사교적이며, 모두가 편안하도록 분위기를 세심하게 살펴요.',s:['뛰어난 배려와 친화력','협력과 화합을 이끌어요','책임감 있는 섬김','실질적인 도움'],w:['다른 사람의 시선과 평가에 민감해요','갈등 상황에서 지나치게 맞춰요','거절을 어려워해요','비판에 쉽게 상처받아요'],c:['교사','간호사','사회복지사','HR·인사','서비스·호텔','행사 기획','고객관리','비서·총무'],f:'환대와 돌봄의 은사가 있어요. 사람의 인정보다 하나님의 인정 안에서 쉬는 것이 성장 포인트예요.',b:['마르다','누가복음 10:38–42, 요한복음 11:20–27','예수님을 집에 모셔 섬기고, 나사로의 죽음 앞에서 “주는 그리스도시요”라고 고백했어요.'],l:[['ISFP','서로를 다정하게 챙기는 따뜻한 관계예요.'],['ISTP','ESFJ의 돌봄과 ISTP의 실용적인 해결이 균형을 이뤄요.']],k:[['ISFJ','섬김과 돌봄의 드림팀이에요.'],['ESFP','행사와 새가족 환영에서 최고의 시너지를 내요.']],x:[['INTP','독립적이고 논리 중심인 INTP는 ESFJ의 정서적 기대를 알아채기 어려워요.'],['INTJ','INTJ의 직설적인 효율이 ESFJ에게 서운함으로 다가올 수 있어요.']]},
+ENFJ:{g:'NF',n:'사람을 세우는 리더',d:'사람의 가능성을 보고 격려하며 이끄는 리더예요. 따뜻한 카리스마로 공동체를 한 방향으로 모으고, 다른 사람의 성장을 기뻐해요.',s:['격려와 동기부여','뛰어난 소통과 공감','공동체를 하나로 모아요','책임감과 헌신'],w:['남을 돌보느라 자신은 지쳐요','거절을 어려워해요','인정받지 못하면 상처받아요','지나친 이상주의'],c:['교사·강사','목회·사역자','상담·코칭','교육 담당자','홍보·PR','비영리 리더','공공·정책','아나운서'],f:'공동체를 세우는 은사가 커요. 사람을 세우는 일보다 먼저 하나님 앞에 홀로 머무는 시간이 성장 포인트예요.',b:['바나바','사도행전 4:36–37, 9:27, 11:22–26','‘위로의 아들’. 모두가 두려워하던 바울을 받아 주고 세워 준 격려의 사람이에요.'],l:[['INFP','ENFJ의 따뜻한 리드와 INFP의 진심이 깊게 통해요.'],['ISFP','서로를 세심하게 아끼는 따뜻한 관계예요.']],k:[['INTJ','ENFJ가 사람을 모으고 INTJ가 전략을 짜면 강력한 팀이 돼요.'],['ESFJ','새가족·소그룹 같은 사람 중심 사역에 탁월해요.']],x:[['ISTP','감정 나눔이 적은 ISTP에게 ENFJ의 관심이 부담일 수 있어요.'],['INTP','논리 중심의 INTP는 ENFJ의 감정적인 호소를 이해하기 어려울 수 있어요.']]},
+ENTJ:{g:'NT',n:'목표를 향한 추진가',d:'목표를 세우고 사람과 자원을 모아 힘 있게 밀고 나가는 리더예요. 결단력 있고 전략적이며, 비효율을 참지 못해요.',s:['강한 추진력과 결단','전략적 사고','리더십과 조직력','자신감'],w:['강압적이고 독선적으로 보일 수 있어요','감정을 소홀히 다뤄요','참을성이 부족해요','실패하면 자신을 몰아세워요'],c:['경영자','컨설턴트','변호사','정치·공공','투자·금융','프로젝트 디렉터','대학교수','군 지휘관'],f:'비전을 이루는 리더의 은사가 있어요. 내 계획보다 하나님의 때를 기다리는 겸손과 경청이 성장 포인트예요.',b:['드보라','사사기 4–5장','사사로서 이스라엘을 다스리고, 바락을 세워 전쟁을 결단력 있게 이끈 지도자예요.'],l:[['INTP','INTP의 독창성이 ENTJ의 목표에 깊이를 더해요.'],['INFP','INFP의 따뜻함이 ENTJ를 부드럽게 만들어요.']],k:[['INTJ','전략과 실행의 최강 조합이에요.'],['INFJ','INFJ의 사람에 대한 통찰이 ENTJ의 추진에 방향을 더해요.']],x:[['ISFP','ENTJ의 빠른 속도와 직설이 ISFP에게 압박이 될 수 있어요.'],['ESFP','장기 목표 중심의 ENTJ와 지금을 즐기는 ESFP는 우선순위가 달라 충돌하기 쉬워요.']]}
+};
+const HC={
+ISTJ:'행축 준비의 숨은 기둥이에요. 명단·일정·물품 체크리스트를 맡아 빈틈없이 준비하고, 태신자에게 꾸준히 안부를 전하며 신뢰를 쌓아요.',
+ISFJ:'태신자의 이름과 필요를 기억하고 작은 선물이나 손편지로 마음을 전해요. 행축 당일 안내와 식탁 섬김에서 빛나요.',
+INFJ:'태신자 한 사람을 위해 깊이 중보기도하고, 진심 어린 1:1 대화로 마음 문을 열어요. 초청 편지 쓰기에 강해요.',
+INTJ:'행축 전체 흐름과 전도 전략을 설계해요. 태신자 관리 방법을 체계화하고, 신앙에 대한 질문에 논리적으로 답해 줄 수 있어요.',
+ISTP:'음향·영상·무대 세팅 같은 행축 현장의 기술 섬김을 맡아요. 말보다 실제 도움으로 태신자에게 다가가요.',
+ISFP:'초청장, 포스터, 포토존 꾸미기로 행축의 분위기를 아름답게 만들어요. 부담 없이 곁에 머무는 따뜻함으로 태신자를 편안하게 해요.',
+INFP:'간증 글과 초청 메시지를 진심을 담아 써요. 지친 친구의 이야기를 판단 없이 들어 주는 경청의 전도자예요.',
+INTP:'교회와 신앙에 대한 친구들의 ‘왜?’에 차분히 답해 줄 수 있어요. 행축 신청서·설문 같은 시스템 만들기도 도와요.',
+ESTP:'캠퍼스·동네 초청, 행축 현장 진행처럼 발로 뛰는 전도에서 빛나요. 친구를 부담 없이 데려오는 친화력이 강점이에요.',
+ESFP:'행축의 MC, 레크리에이션, 찬양으로 축제 분위기를 살려요. 처음 온 태신자도 금방 웃게 만드는 환영 담당이에요.',
+ENFP:'태신자 초청 아이디어와 SNS 홍보를 이끌어요. 사람을 잇는 힘으로 여러 친구를 행축에 초대할 수 있어요.',
+ENTP:'새로운 전도 방식과 행축 기획 아이디어를 내요. 신앙에 회의적인 친구와도 즐겁게 대화를 이어 가요.',
+ESTJ:'행축 준비팀을 조직하고 역할과 일정을 관리해요. 태신자 명단과 진행 상황을 끝까지 책임지고 챙겨요.',
+ESFJ:'태신자 환영, 식사, 후속 연락을 챙겨요. 행축 이후에도 새가족이 공동체에 잘 정착하도록 돌봐요.',
+ENFJ:'공동체를 하나로 모아 행축의 비전을 나누고 격려해요. 태신자를 공동체로 이어 주는 다리 역할을 해요.',
+ENTJ:'행축의 목표를 세우고 팀을 이끌어요. 행축 전체 진행을 결단력 있게 조율해요.'};
+const Q=[['주말에 쉬고 싶을 때 나는','사람들을 만나며 충전한다','혼자만의 시간으로 충전한다'],['설명을 들을 때 더 좋은 것은','구체적인 예시와 순서','전체 그림과 핵심 의미'],['친구가 고민을 털어놓으면','해결 방법을 먼저 찾아 준다','마음부터 공감해 준다'],['여행을 갈 때 나는','일정을 미리 계획한다','가서 그때그때 정한다'],['새로운 모임에 가면','먼저 말을 걸고 인사한다','누군가 다가와 주길 기다린다'],['처음 가는 장소를 찾을 때','지도와 안내를 꼼꼼히 따른다','감으로 방향을 잡아 간다'],['결정을 내릴 때 더 중요한 것은','무엇이 옳고 합리적인가','사람들이 어떻게 느낄까'],['과제나 할 일은','미리미리 끝내 둔다','마감이 다가와야 집중된다'],['생각을 정리할 때 나는','말하면서 정리된다','속으로 충분히 생각한 뒤 말한다'],['대화할 때 나는 주로','있었던 일을 그대로 이야기한다','비유와 상상을 섞어 이야기한다'],['더 기분 좋은 칭찬은','“정말 잘했다, 실력 있네!”','“네 덕분이야, 고마워!”'],['내 방이나 책상은','정해진 자리에 정리돼 있다','나만 아는 질서가 있다'],['연락이 많이 오는 날이면','신나고 활기가 생긴다','조금 지치고 쉬고 싶다'],['성경을 읽을 때 더 끌리는 것은','오늘 실천할 구체적인 적용','말씀에 담긴 깊은 의미와 그림'],['갈등이 생기면 나는','문제를 분명히 짚고 넘어간다','관계가 상하지 않게 조심한다'],['갑자기 약속이 바뀌면','조금 불편하고 당황스럽다','괜찮다, 오히려 재밌다'],['소그룹 나눔 시간에 나는','먼저 이야기하는 편이다','듣다가 차례가 오면 말한다'],['새 일을 시작할 때','해 본 방식이 안심된다','새로운 방식을 시도하고 싶다'],['피드백을 줄 때 나는','솔직하고 정확하게 말한다','상대 기분을 살펴 부드럽게 말한다'],['주일 하루를 보낼 때','정해진 순서대로가 좋다','흐름에 맡기는 게 좋다']];
+const ORDER={ST:['ISTJ','ESTJ','ISTP','ESTP'],SF:['ISFJ','ESFJ','ISFP','ESFP'],NF:['INFJ','INFP','ENFJ','ENFP'],NT:['INTJ','INTP','ENTJ','ENTP']};
+const KEYS=Object.keys(T);
+const col=t=>`var(${G[T[t].g][2]})`;
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const tint={ST:'#2563C9',SF:'#C2541B',NF:'#16806E',NT:'#6A45C2'};
+const SNAP_DATE='2026년 12월 18일';
+const SNAP=[['이정숙 권사님','INTJ'],['정부용 권사님','ENTJ'],['강미숙 집사님','INFJ'],['윤성화 전도사님','ENFP'],['서지훈 형제님','ENFP'],['김영순 권사님','ENFP'],['김금해 권사님','ISTJ'],['남현정 권사님','ESTJ'],['이희성 전도사님','ESTP'],['채금자 사모님','ISFP'],['담임 목사님','ESFJ'],['김필연 권사님','ESFJ'],['이영숙 권사님','ESFP'],['이동욱 집사님','ISTP'],['권민정 자매님','ESTP'],['이은정 집사님','ESFJ'],['주이슬 사모님','INFP'],['김예림 자매님','ISFJ'],['장희선 집사님','INTP'],['권민지 자매님','ISTJ'],['김성두 집사님','ENFJ'],['박지수 권찰님','ESFJ'],['이상철 장로님','ESTJ'],['조상희 자매님','ISFJ'],['권형운 형제님','INTP'],['조영은 자매님','ISTJ'],['정유리 자매님','ISTJ'],['강은비 자매님','ISFJ'],['강희윤 자매님','ESFP'],['박종훈 형제님','ISTJ'],['김준혁 형제님','ESFP'],['이레하 (유초등부)','ISTP'],['양승희 집사님','ISTJ'],['강혜경 권사님','INTP'],['주영희 집사님','ESTP'],['홍서희 집사님','ISTJ'],['양기윤 집사님','ESFP'],['황미자 권사님','ISTJ'],['소수지 집사님','ESFJ'],['정일순 집사님','ESTJ'],['홍세진 권사님','ISFP'],['김신자 권사님','ESFJ']].map(([name,type],i)=>({id:'s'+i,name,type}));
+let members=SNAP.slice(),canEdit=false,db=null,live=false;
+
+const $=id=>document.getElementById(id);
+function count(t){return members.filter(m=>m.type===t).length}
+function pct(n){return members.length?Math.round(n/members.length*1000)/10:0}
+
+function renderGrid(){
+  $('groups').innerHTML=Object.keys(ORDER).map(g=>`<div class="grp"><h2>${G[g][0]} <small style="font-weight:500;opacity:.8">· ${g}</small></h2><div class="cards">${ORDER[g].map(t=>{const n=count(t);return `<a class="tc" href="#${t}" style="--c:${tint[g]};--c2:${tint[g]}"><b>${t}</b><span>${T[t].n}</span><i>${members.length?`우리 교회 ${pct(n)}% · ${n}명`:'자세히 보기'}</i></a>`}).join('')}</div></div>`).join('');
+}
+function renderMap(){
+  $('tot').textContent=members.length;
+  const pairs=[['E','I'],['S','N'],['T','F'],['J','P']];
+  $('dims').innerHTML=pairs.map(([a,b],i)=>{const na=members.filter(m=>m.type[i]===a).length,nb=members.length-na,pa=members.length?Math.round(na/members.length*100):50;return `<div class="dim">${a} ${na}명 · ${b} ${nb}명<div class="bar"><span style="width:${pa}%;background:var(--main)">${members.length?a+' '+pa+'%':''}</span><span style="width:${100-pa}%;background:var(--hot)">${members.length?b+' '+(100-pa)+'%':''}</span></div></div>`}).join('');
+  const list=KEYS.map(t=>[t,count(t)]).sort((x,y)=>y[1]-x[1]||x[0].localeCompare(y[0]));
+  const mx=Math.max(1,...list.map(x=>x[1]));
+  $('rows').innerHTML=list.map(([t,n])=>`<a class="row" href="#${t}" style="--c:${tint[T[t].g]};--c2:${tint[T[t].g]}"><b>${t}</b><span class="t"><span style="width:${n/mx*100}%"></span></span><em>${pct(n)}% · ${n}명</em></a>`).join('');
+}
+function render(){renderGrid();renderMap();const h=location.hash.slice(1);if($('dlg').open&&T[h])openType(h,true)}
+
+function pr(arr){return `<div class="pair">${arr.map(([t,w])=>`<div class="pr"><a href="#${t}" style="--pc:${tint[T[t].g]}">${t}</a><span>${esc(w)}</span></div>`).join('')}</div>`}
+function openType(t,keep){
+  const d=T[t],c=tint[d.g],n=count(t),dlg=$('dlg');
+  const names=members.filter(m=>m.type===t).sort((a,b)=>String(a.name).localeCompare(String(b.name),'ko'));
+  dlg.style.setProperty('--c',c);dlg.style.setProperty('--c2',c);
+  dlg.innerHTML=`<div class="dh"><button class="x" id="cx" aria-label="닫기">×</button><h2 id="dt">${t}</h2><p>${d.n} · ${G[d.g][0]}</p><span class="our">우리 교회 ${n}명 · ${pct(n)}%</span></div>
+  <div class="db">
+    <section><h3>유형 설명</h3><p>${d.d}</p></section>
+    <div class="two"><section class="box"><h3>강점</h3><ul>${d.s.map(x=>`<li>${x}</li>`).join('')}</ul></section><section class="box"><h3>약점 · 조심할 점</h3><ul>${d.w.map(x=>`<li>${x}</li>`).join('')}</ul></section></div>
+    <section class="box"><h3>어울리는 진로 분야</h3><div class="tags">${d.c.map(x=>`<span>${x}</span>`).join('')}</div></section>
+    <div class="two"><section class="box"><h3>닮은 성경 인물 · ${d.b[0]}</h3><p class="verse">${d.b[2]}</p><p style="font-size:13.5px;color:var(--mute);margin-top:6px">${d.b[1]}</p></section><section class="box"><h3>신앙 성장 포인트</h3><p>${d.f}</p></section></div>
+    <section class="box" style="border:2px solid var(--hot)"><h3 style="color:var(--hot)">행축 사역에서 빛나는 나</h3><p>${HC[t]}</p></section>
+    <section class="box"><h3>잘 맞는 교제(친구·연인) 유형</h3>${pr(d.l)}</section>
+    <section class="box"><h3>직장·사역에서 시너지 좋은 유형</h3>${pr(d.k)}</section>
+    <section class="box"><h3>서로 이해가 더 필요한 유형과 이유</h3>${pr(d.x)}<p style="font-size:13.5px;color:var(--mute);margin-top:8px">이해가 더 필요하다는 건 ‘안 맞는다’가 아니라, 서로를 배울 것이 가장 많은 관계라는 뜻이에요.</p></section>
+    <section class="box"><h3>우리 교회의 ${t}</h3><div class="names" id="nms">${names.length?names.map(m=>`<span>${esc(m.name)}${canEdit&&live?`<button data-id="${esc(m.id)}" aria-label="${esc(m.name)} 삭제">×</button>`:''}</span>`).join(''):'<span>아직 등록한 사람이 없어요</span>'}</div></section>
+  </div>`;
+  $('cx').onclick=()=>closeDlg();
+  dlg.querySelectorAll('[data-id]').forEach(b=>b.onclick=async()=>{try{await db.doc('members/'+b.dataset.id).delete()}catch(e){b.textContent='!'}});
+  if(!dlg.open)dlg.showModal();
+  if(!keep)dlg.scrollTop=0;
+}
+function closeDlg(){if(location.hash)history.replaceState(null,'',location.pathname+location.search);$('dlg').close()}
+$('dlg').addEventListener('close',()=>{if(location.hash)history.replaceState(null,'',location.pathname+location.search)});
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))closeDlg()});
+function route(){const h=location.hash.slice(1).toUpperCase();if(T[h])openType(h);else if($('dlg').open)$('dlg').close()}
+window.addEventListener('hashchange',route);
+
+function hid(s){let h=5381;for(const ch of s)h=((h<<5)+h+ch.codePointAt(0))>>>0;return 'm'+h.toString(36)}
+const LINK='https://somyung-mirae.github.io/mbti/';
+async function drawCard(nm,t){
+  try{await Promise.all([document.fonts.load('900 40px "Noto Sans KR"'),document.fonts.load('700 40px "Noto Sans KR"')])}catch(e){}
+  const c=document.createElement('canvas');c.width=1080;c.height=1080;const x=c.getContext('2d');if(!x)return null;
+  const col=tint[T[t].g];
+  x.fillStyle='#2448C9';x.fillRect(0,0,1080,1080);
+  const fnt=(w,z)=>`${w} ${z}px "Noto Sans KR", sans-serif`;
+  const rr=(a,b,w,h,r)=>{x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath()};
+  x.fillStyle='#fff';x.font=fnt(700,34);const lab='남양주 소명교회 MBTI';const lw=x.measureText(lab).width;rr(80,80,lw+56,64,32);x.fill();
+  x.fillStyle='#1B2B6B';x.textBaseline='middle';x.fillText(lab,108,113);
+  x.textBaseline='alphabetic';x.fillStyle='#fff';x.font=fnt(700,52);
+  x.fillText('나의 유형은',80,270);
+  rr(80,320,920,360,40);x.save();x.clip();x.fillStyle='#fff';x.fillRect(80,320,920,360);x.fillStyle=col;x.fillRect(80,320,920,26);x.restore();
+  x.fillStyle=col;x.font=fnt(900,190);x.textAlign='center';x.fillText(t,540,560);
+  x.fillStyle='#18202E';x.font=fnt(700,50);x.fillText(T[t].n,540,640);
+  x.textAlign='left';x.fillStyle='#FFD54A';x.font=fnt(700,40);x.fillText('나의 강점',80,770);
+  x.fillStyle='#fff';x.font=fnt(500,36);T[t].s.slice(0,2).forEach((v,i)=>{let s2=v;while(x.measureText('· '+s2).width>920)s2=s2.slice(0,-1);x.fillText('· '+s2,80,830+i*54)});
+  x.fillStyle='#D7DEFF';x.font=fnt(500,30);x.fillText('나도 3분 간이 검사 해 보기 · 남양주 소명교회 MBTI 가이드',80,1010);
+  try{return c.toDataURL('image/png')}catch(e){return null}
+}
+$('qs').innerHTML=Q.map(([q,a,b],i)=>`<fieldset><legend>${i+1}. ${q}</legend><label><input type="radio" name="q${i}" value="a">ⓐ ${a}</label><label><input type="radio" name="q${i}" value="b">ⓑ ${b}</label></fieldset>`).join('');
+$('qf').addEventListener('reset',()=>{$('res').style.display='none';$('qm').textContent=''});
+$('qf').addEventListener('submit',e=>{
+  e.preventDefault();
+  const ans=Q.map((_,i)=>{const r=document.querySelector(`input[name=q${i}]:checked`);return r?r.value:null});
+  const left=ans.filter(x=>!x).length;
+  if(left){$('qm').textContent=`아직 ${left}문항이 남았어요`;const i=ans.indexOf(null);document.querySelector(`input[name=q${i}]`).focus();return}
+  $('qm').textContent='';
+  const L=[['E','I'],['S','N'],['T','F'],['J','P']];
+  const t=L.map(([a,b],d)=>{let n=0;for(let i=d;i<20;i+=4)if(ans[i]==='a')n++;return n>=3?a:b}).join('');
+  const nm='나';
+  const r=$('res');r.style.display='flex';
+  r.innerHTML=`<div><div style="font-size:16px;opacity:.95">나의 MBTI 유형은</div><span class="ty">${t}</span><div style="font-weight:700">${T[t].n}</div></div><div class="acts"><a href="#${t}">자세히 보기</a><button type="button" id="cp">결과 문구 복사</button></div>
+  <div class="card2"><img id="rimg" alt="${t} 결과 이미지"><div><p><b>카톡으로 공유하기</b></p><p>① 왼쪽 결과 이미지를 <b>길게 눌러 저장</b>하고 카톡으로 보내요.<br>② ‘결과 문구 복사’를 누르고 카톡 대화창에 <b>붙여넣기</b> 해요.</p><p style="opacity:.95">결과 이미지를 <b>이희성 전도사님께 보내 주시면</b> 우리 교회 MBTI 지도에 등록해 드려요!</p><textarea id="ctx" readonly aria-label="공유 문구"></textarea></div></div>`;
+  const txt=`나의 MBTI 유형은 ${t} · ${T[t].n}!\n남양주 소명교회 MBTI 가이드에서 3분 간이 검사를 해 보세요 👉 ${LINK}`;
+  $('ctx').value=txt;
+  $('cp').onclick=async()=>{try{await navigator.clipboard.writeText(txt);$('cp').textContent='복사됐어요!'}catch(e){$('ctx').focus();$('ctx').select();$('cp').textContent='아래 문구를 길게 눌러 복사하세요'}};
+  drawCard(nm,t).then(u=>{if(u)$('rimg').src=u}).catch(()=>{});
+  r.scrollIntoView({behavior:'smooth',block:'start'});
+});
+render();route();
+$('st').textContent=`${SNAP_DATE} 기준 명단이에요. 막대를 누르면 그 유형의 자세한 설명과 명단을 볼 수 있어요.`;
+
+
+}
+</script>
+</body>
+</html>
