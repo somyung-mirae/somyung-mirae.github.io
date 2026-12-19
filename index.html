@@ -346,7 +346,7 @@ const byDept=id=>P.filter(p=>p.d===id).sort((a,b)=>ko(a.name,b.name));
 $('mosaic').innerHTML=P.filter((p,i)=>i%2===0).concat(P[1]).slice(0,24).map(p=>`<button type="button" data-id="${p.id}" aria-label="${esc(p.name)} 기도카드"><img src="${img(p)}" alt="" loading="lazy"></button>`).join('');
 
 /* five */
-$('five').innerHTML=FIVE.map((f,i)=>`<article class="pc"><span class="n">${i+1}</span><h3>${esc(f[0])}</h3><p class="verse" style="margin:0">“${esc(f[1])}”<i>${esc(f[2])} (개역개정)</i></p><ul>${f[3].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></article>`).join('');
+$('five').innerHTML=FIVE.map((f,i)=>`<article class="pc"><span class="n">${i+1}</span><h3>${esc(f[0])}</h3><p class="verse" style="margin:0">“${esc(f[1])}”<i>${esc(f[2])}</i></p><ul>${f[3].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></article>`).join('');
 
 /* blessing */
 const hasB=s=>{const c=s.charCodeAt(s.length-1);return c>=0xAC00&&c<=0xD7A3&&(c-0xAC00)%28!==0};
