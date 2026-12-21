@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>남양주 소명교회 MBTI 가이드</title>
+<title>남양주 소명교회 행축 MBTI</title>
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://somyung-mirae.github.io/mbti/">
-<meta property="og:title" content="남양주 소명교회 MBTI 가이드">
+<meta property="og:title" content="남양주 소명교회 행축 MBTI">
 <meta property="og:description" content="NEW 이름으로 찾기 · 나와 서로 힘이 되어 주는 성도님 · 3분 MBTI 간이 검사">
 <meta property="og:image" content="https://somyung-mirae.github.io/mbti/thumb.png">
 <meta property="og:image:width" content="1200">
@@ -88,7 +88,7 @@ button,input,select{font:inherit;font-size:16px}
   <div class="wrap">
     <div class="top">
       <div>
-        <h1>남양주 소명교회 MBTI 가이드</h1>
+        <h1>남양주 소명교회 행축 MBTI</h1>
         <p>나를 알고, 서로를 세우는 16가지 이야기. 유형을 누르면 강점과 약점, 진로, 닮은 성경 인물, 서로 힘이 되어 주는 관계까지 자세히 볼 수 있어요.</p>
       </div>
       <span class="chip">남양주 소명교회 · 제작 청년부</span>
@@ -380,7 +380,7 @@ async function drawCard(nm,t){
   x.fillStyle='#2448C9';x.fillRect(0,0,1080,1080);
   const fnt=(w,z)=>`${w} ${z}px "Noto Sans KR", sans-serif`;
   const rr=(a,b,w,h,r)=>{x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath()};
-  x.fillStyle='#fff';x.font=fnt(700,34);const lab='남양주 소명교회 MBTI';const lw=x.measureText(lab).width;rr(80,80,lw+56,64,32);x.fill();
+  x.fillStyle='#fff';x.font=fnt(700,34);const lab='남양주 소명교회 행축 MBTI';const lw=x.measureText(lab).width;rr(80,80,lw+56,64,32);x.fill();
   x.fillStyle='#1B2B6B';x.textBaseline='middle';x.fillText(lab,108,113);
   x.textBaseline='alphabetic';x.fillStyle='#fff';x.font=fnt(700,52);
   x.fillText('나의 유형은',80,270);
@@ -389,7 +389,7 @@ async function drawCard(nm,t){
   x.fillStyle='#18202E';x.font=fnt(700,50);x.fillText(T[t].n,540,640);
   x.textAlign='left';x.fillStyle='#FFD54A';x.font=fnt(700,40);x.fillText('나의 강점',80,770);
   x.fillStyle='#fff';x.font=fnt(500,36);T[t].s.slice(0,2).forEach((v,i)=>{let s2=v;while(x.measureText('· '+s2).width>920)s2=s2.slice(0,-1);x.fillText('· '+s2,80,830+i*54)});
-  x.fillStyle='#D7DEFF';x.font=fnt(500,30);x.fillText('나도 3분 간이 검사 해 보기 · 남양주 소명교회 MBTI 가이드',80,1010);
+  x.fillStyle='#D7DEFF';x.font=fnt(500,30);x.fillText('나도 3분 간이 검사 해 보기 · 남양주 소명교회 행축 MBTI',80,1010);
   try{return c.toDataURL('image/png')}catch(e){return null}
 }
 $('qs').innerHTML=Q.map(([q,a,b],i)=>`<fieldset><legend>${i+1}. ${q}</legend><label><input type="radio" name="q${i}" value="a">ⓐ ${a}</label><label><input type="radio" name="q${i}" value="b">ⓑ ${b}</label></fieldset>`).join('');
@@ -406,7 +406,7 @@ $('qf').addEventListener('submit',e=>{
   const r=$('res');r.style.display='flex';
   r.innerHTML=`<div><div style="font-size:16px;opacity:.95">나의 MBTI 유형은</div><span class="ty">${t}</span><div style="font-weight:700">${T[t].n}</div></div><div class="acts"><a href="#${t}">자세히 보기</a><button type="button" id="cp">결과 문구 복사</button></div>
   <div class="card2"><img id="rimg" alt="${t} 결과 이미지"><div><p><b>카톡으로 공유하기</b></p><p>① 왼쪽 결과 이미지를 <b>길게 눌러 저장</b>하고 카톡으로 보내요.<br>② ‘결과 문구 복사’를 누르고 카톡 대화창에 <b>붙여넣기</b> 해요.</p><p style="opacity:.95">결과 이미지를 <b>이희성 전도사님께 보내 주시면</b> 우리 교회 MBTI 지도에 등록해 드려요!</p><textarea id="ctx" readonly aria-label="공유 문구"></textarea></div></div>`;
-  const txt=`나의 MBTI 유형은 ${t} · ${T[t].n}!\n남양주 소명교회 MBTI 가이드에서 3분 간이 검사를 해 보세요 👉 ${LINK}`;
+  const txt=`나의 MBTI 유형은 ${t} · ${T[t].n}!\n남양주 소명교회 행축 MBTI에서 3분 간이 검사를 해 보세요 👉 ${LINK}`;
   $('ctx').value=txt;
   $('cp').onclick=async()=>{try{await navigator.clipboard.writeText(txt);$('cp').textContent='복사됐어요!'}catch(e){$('ctx').focus();$('ctx').select();$('cp').textContent='아래 문구를 길게 눌러 복사하세요'}};
   drawCard(nm,t).then(u=>{if(u)$('rimg').src=u}).catch(()=>{});
