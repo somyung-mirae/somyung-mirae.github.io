@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://somyung-mirae.github.io/mbti/thumb.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="claude:search" content="교회 성도를 위한 MBTI 16가지 성격유형 안내 페이지입니다. 유형을 누르면 설명, 강점과 약점, 진로 분야, 닮은 성경 인물, 잘 맞는 교제 유형, 직장 시너지 유형, 이해가 더 필요한 유형을 볼 수 있습니다. 20문항 간이 검사로 유형을 확인할 수 있고, 관리자가 반영한 공동체의 유형별 비율이 막대그래프로 보입니다. 유형별 전도 축제 섬김 포인트도 담겨 있습니다.">
+<meta name="claude:search" content="교회 성도를 위한 MBTI 16가지 성격유형 안내 페이지입니다. 유형을 누르면 설명, 강점과 약점, 진로 분야, 닮은 성경 인물, 잘 맞는 교제 유형, 직장 시너지 유형, 서로의 다름을 배워 가는 유형을 볼 수 있습니다. 20문항 간이 검사로 유형을 확인할 수 있고, 관리자가 반영한 공동체의 유형별 비율이 막대그래프로 보입니다. 유형별 전도 축제 섬김 포인트도 담겨 있습니다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700&display=swap">
 <style>
@@ -95,7 +95,7 @@ button,input,select{font:inherit;font-size:16px}
     </div>
     <section class="find" aria-labelledby="fh">
       <span class="new">NEW</span><h2 id="fh">이름으로 MBTI 찾아보기</h2>
-      <p class="sub">직분 없이 <b>이름만</b> 입력해 보세요. 내 결과와 함께 나와 잘 맞는 성도님, 서로 이해가 필요한 성도님이 보여요. 궁금한 다른 분 이름도 검색할 수 있어요.</p>
+      <p class="sub">직분 없이 <b>이름만</b> 입력해 보세요. 내 결과와 함께 나와 잘 맞는 성도님, 서로의 다름을 배워 가는 성도님이 보여요. 궁금한 다른 분 이름도 검색할 수 있어요.</p>
       <form class="fbar" id="ff" role="search"><input id="fq" type="search" placeholder="예) 홍길동" autocomplete="off" aria-label="이름 입력"><button type="submit">검색</button></form>
       <div class="fmsg" id="fmsg" role="status"></div>
       <div class="pick" id="fpick"></div>
@@ -357,7 +357,7 @@ function openType(t,keep){
     <section class="box" style="border:2px solid var(--hot)"><h3 style="color:var(--hot)">행축 사역에서 빛나는 나</h3><p>${HC[t]}</p></section>
     <section class="box"><h3>잘 맞는 교제(친구·연인) 유형</h3>${pr(d.l)}</section>
     <section class="box"><h3>직장·사역에서 시너지 좋은 유형</h3>${pr(d.k)}</section>
-    <section class="box"><h3>서로 이해가 더 필요한 유형과 이유</h3>${pr(d.x)}<p style="font-size:13.5px;color:var(--mute);margin-top:8px">이해가 더 필요하다는 건 ‘안 맞는다’가 아니라, 서로를 배울 것이 가장 많은 관계라는 뜻이에요.</p></section>
+    <section class="box"><h3>서로의 다름을 배워 가는 유형과 이유</h3>${pr(d.x)}<p style="font-size:13.5px;color:var(--mute);margin-top:8px">성향이 다르다는 건 ‘안 맞는다’가 아니라, 서로를 배울 것이 가장 많은 관계라는 뜻이에요.</p></section>
     <section class="box"><h3>우리 교회의 ${t}</h3><div class="names" id="nms">${names.length?names.map(m=>`<span>${esc(m.name)}${canEdit&&live?`<button data-id="${esc(m.id)}" aria-label="${esc(m.name)} 삭제">×</button>`:''}</span>`).join(''):'<span>아직 등록한 사람이 없어요</span>'}</div></section>
   </div>`;
   $('cx').onclick=()=>closeDlg();
@@ -432,8 +432,8 @@ function showMember(m){
   ${grp('🤝','#2448C9','나와 같은 유형','함께 '+(same)+'명',[[t,'같은 '+t+'끼리는 말하지 않아도 통하는 부분이 많아요.']],m.id)}
   ${grp('💛','#C2541B','나와 잘 맞는 성도님','교제·친구',d.l,m.id)}
   ${grp('✨','#16806E','함께 섬기면 시너지 나는 성도님','사역·직장',d.k,m.id)}
-  ${grp('🌱','#6A45C2','서로 이해가 필요한 성도님','배울 것이 많은 관계',d.x,m.id)}
-  </div><p class="tip">이름을 누르면 그 성도님의 결과로 바로 넘어가요. ‘이해가 필요하다’는 건 안 맞는다는 뜻이 아니라, 서로에게 배울 것이 가장 많다는 뜻이에요.</p>`;
+  ${grp('🌱','#6A45C2','서로의 다름을 배워 가는 성도님','배울 것이 많은 관계',d.x,m.id)}
+  </div><p class="tip">이름을 누르면 그 성도님의 결과로 바로 넘어가요. 성향이 다르다는 건 안 맞는다는 뜻이 아니라, 서로에게 배울 것이 가장 많다는 뜻이에요.</p>`;
   r.classList.add('on');
   $('fdet').onclick=()=>{location.hash=t};
   r.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{const x=members.find(y=>y.id===b.dataset.n);if(x){$('fq').value=pure(x.name);showMember(x);$('ff').scrollIntoView({behavior:'smooth',block:'start'})}});
