@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://somyung-mirae.github.io/mbti/">
 <meta property="og:title" content="남양주 소명교회 MBTI 가이드">
-<meta property="og:description" content="3분 MBTI 간이 검사 + 16가지 유형 완벽 가이드">
+<meta property="og:description" content="NEW 이름으로 찾기 · 나와 잘 맞는 성도님 확인 · 3분 MBTI 간이 검사">
 <meta property="og:image" content="https://somyung-mirae.github.io/mbti/thumb.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -48,6 +48,42 @@ button,input,select{font:inherit;font-size:16px}
 @media(max-width:900px){.groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:460px){.groups{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>
+.find{background:#fff;color:#18202E;border-radius:20px;padding:18px 18px 16px;margin-bottom:22px;box-shadow:0 10px 30px rgba(10,20,60,.18)}
+.find .new{display:inline-block;background:var(--hot);color:#fff;font-size:12.5px;font-weight:900;padding:3px 10px;border-radius:999px;margin-right:8px;vertical-align:middle}
+.find h2{font-size:clamp(20px,3vw,26px);color:#18202E;display:inline;vertical-align:middle}
+.find p.sub{margin:6px 0 12px;font-size:14.5px;color:#4D5768}
+.fbar{display:flex;gap:8px}
+.fbar input{flex:1;height:52px;border:2px solid #C9D2EA;border-radius:14px;padding:0 14px;font-size:18px;background:#fff;color:#18202E}
+.fbar input:focus{border-color:#2448C9;outline:none}
+.fbar button{flex:none;height:52px;padding:0 22px;border:0;border-radius:14px;background:#2448C9;color:#fff;font-weight:900;font-size:17px;cursor:pointer}
+.fmsg{margin-top:10px;font-size:14.5px;font-weight:700;color:#4D5768}
+.fmsg:empty{display:none}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pick button{border:1.5px solid #C9D2EA;background:#F4F6FB;color:#18202E;border-radius:999px;padding:8px 14px;font-weight:700;cursor:pointer;font-size:15px}
+.fr{margin-top:14px;display:none}
+.fr.on{display:block}
+.me{border-radius:16px;background:var(--c);color:#fff;padding:16px 18px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
+.me .who{font-size:15px;font-weight:700;opacity:.95}
+.me .ty{display:block;font-size:42px;font-weight:900;letter-spacing:.05em;line-height:1.1}
+.me .nk{font-weight:700}
+.me button{border:0;border-radius:12px;background:#fff;color:var(--c);font-weight:900;min-height:44px;padding:0 16px;cursor:pointer}
+.me .desc{flex:1 1 100%;margin:0;font-size:14.5px;line-height:1.55;color:#fff;opacity:.95}
+.thread{margin-top:14px;display:grid;gap:12px}
+.cm{display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;align-items:start}
+.cm .av{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;background:var(--k)}
+.cm .bub{background:#F4F6FB;border-radius:4px 16px 16px 16px;padding:12px 14px}
+.cm h3{font-size:15.5px;font-weight:900;color:#18202E;margin:0 0 4px}
+.cm h3 small{font-weight:700;color:var(--k)}
+.rp{margin-top:8px;padding-top:8px;border-top:1px dashed #D3DAEA;display:grid;gap:6px}
+.rp .why{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;color:#4D5768}
+.rp .why b{flex:none;font-size:12.5px;font-weight:900;color:#fff;background:var(--pc);border-radius:6px;padding:1px 7px;margin-top:2px;letter-spacing:.03em}
+.ppl{display:flex;flex-wrap:wrap;gap:6px}
+.ppl button{border:1px solid #D3DAEA;background:#fff;color:#18202E;border-radius:999px;padding:5px 12px 5px 6px;font-size:14.5px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.ppl button i{font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--pc);color:#fff;font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.ppl .none{font-size:13.5px;color:#7A8496}
+.fr .tip{font-size:13px;color:#4D5768;margin:10px 0 0}
+</style>
 <header class="hero">
   <div class="wrap">
     <div class="top">
@@ -57,6 +93,14 @@ button,input,select{font:inherit;font-size:16px}
       </div>
       <span class="chip">남양주 소명교회 · 제작 청년부</span>
     </div>
+    <section class="find" aria-labelledby="fh">
+      <span class="new">NEW</span><h2 id="fh">이름으로 MBTI 찾아보기</h2>
+      <p class="sub">직분 없이 <b>이름만</b> 입력해 보세요. 내 결과와 함께 나와 잘 맞는 성도님, 서로 이해가 필요한 성도님이 보여요. 궁금한 다른 분 이름도 검색할 수 있어요.</p>
+      <form class="fbar" id="ff" role="search"><input id="fq" type="search" placeholder="예) 홍길동" autocomplete="off" aria-label="이름 입력"><button type="submit">검색</button></form>
+      <div class="fmsg" id="fmsg" role="status"></div>
+      <div class="pick" id="fpick"></div>
+      <div class="fr" id="fr" aria-live="polite"></div>
+    </section>
     <div class="groups" id="groups"></div>
   </div>
 </header>
@@ -367,6 +411,42 @@ $('qf').addEventListener('submit',e=>{
   $('cp').onclick=async()=>{try{await navigator.clipboard.writeText(txt);$('cp').textContent='복사됐어요!'}catch(e){$('ctx').focus();$('ctx').select();$('cp').textContent='아래 문구를 길게 눌러 복사하세요'}};
   drawCard(nm,t).then(u=>{if(u)$('rimg').src=u}).catch(()=>{});
   r.scrollIntoView({behavior:'smooth',block:'start'});
+});
+
+const pure=s=>String(s).replace(/\s*\(.*?\)\s*/g,'').split(/\s+/)[0];
+const ALIAS={'신용하':'담임 목사님'};
+function norm(s){return String(s).replace(/\s/g,'')}
+function find(q){q=norm(q);if(!q)return[];if(ALIAS[q])return members.filter(m=>m.name===ALIAS[q]);
+  const ex=members.filter(m=>pure(m.name)===q);if(ex.length)return ex;
+  return q.length>=2?members.filter(m=>norm(m.name).includes(q)):[]}
+function ppl(t,self){const ms=members.filter(m=>m.type===t&&m.id!==self).sort((a,b)=>a.name.localeCompare(b.name,'ko'));
+  return ms.length?ms.map(m=>`<button type="button" data-n="${esc(m.id)}"><i>${esc(pure(m.name).charAt(0))}</i>${esc(m.name)}</button>`).join(''):'<span class="none">아직 등록한 성도님이 없어요</span>'}
+function grp(icon,k,title,sub,arr,self){return `<div class="cm" style="--k:${k}"><div class="av" aria-hidden="true">${icon}</div><div class="bub"><h3>${title} <small>${sub}</small></h3>${arr.map(([t,w])=>`<div class="rp" style="--pc:${tint[T[t].g]}"><div class="why"><b>${t}</b><span>${esc(w)}</span></div><div class="ppl">${ppl(t,self)}</div></div>`).join('')}</div></div>`}
+function showMember(m){
+  const t=m.type,d=T[t],c=tint[d.g],r=$('fr');
+  $('fpick').innerHTML='';$('fmsg').textContent='';
+  const same=members.filter(x=>x.type===t&&x.id!==m.id).length;
+  r.style.setProperty('--c',c);
+  r.innerHTML=`<div class="me"><div><span class="who">${esc(m.name)}의 유형은</span><span class="ty">${t}</span><span class="nk">${d.n} · ${G[d.g][0]}</span></div><button type="button" id="fdet">유형 자세히 보기</button><p class="desc">${d.d}</p></div>
+  <div class="thread">
+  ${grp('🤝','#2448C9','나와 같은 유형','함께 '+(same)+'명',[[t,'같은 '+t+'끼리는 말하지 않아도 통하는 부분이 많아요.']],m.id)}
+  ${grp('💛','#C2541B','나와 잘 맞는 성도님','교제·친구',d.l,m.id)}
+  ${grp('✨','#16806E','함께 섬기면 시너지 나는 성도님','사역·직장',d.k,m.id)}
+  ${grp('🌱','#6A45C2','서로 이해가 필요한 성도님','배울 것이 많은 관계',d.x,m.id)}
+  </div><p class="tip">이름을 누르면 그 성도님의 결과로 바로 넘어가요. ‘이해가 필요하다’는 건 안 맞는다는 뜻이 아니라, 서로에게 배울 것이 가장 많다는 뜻이에요.</p>`;
+  r.classList.add('on');
+  $('fdet').onclick=()=>{location.hash=t};
+  r.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{const x=members.find(y=>y.id===b.dataset.n);if(x){$('fq').value=pure(x.name);showMember(x);$('ff').scrollIntoView({behavior:'smooth',block:'start'})}});
+}
+$('ff').addEventListener('submit',e=>{e.preventDefault();$('fq').blur();
+  const q=$('fq').value.trim(),r=$('fr'),res=find(q);
+  r.classList.remove('on');r.innerHTML='';$('fpick').innerHTML='';
+  if(!q){$('fmsg').textContent='이름을 입력해 주세요.';return}
+  if(!res.length){$('fmsg').innerHTML=`‘${esc(q)}’ 님의 결과는 아직 없어요. <a href="#test" style="color:#2448C9">3분 간이 검사</a>를 해 보고 결과를 이희성 전도사님께 카톡으로 보내 주세요!`;return}
+  if(res.length===1){showMember(res[0]);return}
+  $('fmsg').textContent=`‘${q}’ 이름으로 ${res.length}분이 있어요. 찾는 분을 눌러 주세요.`;
+  $('fpick').innerHTML=res.map(m=>`<button type="button" data-n="${esc(m.id)}">${esc(m.name)}</button>`).join('');
+  $('fpick').querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>showMember(members.find(y=>y.id===b.dataset.n)));
 });
 render();route();
 $('st').textContent=`${SNAP_DATE} 기준 명단이에요. 막대를 누르면 그 유형의 자세한 설명과 명단을 볼 수 있어요.`;
